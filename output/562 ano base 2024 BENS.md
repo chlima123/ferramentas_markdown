@@ -1,0 +1,10244 @@
+CHARLES HAMILTON DOS SANTOS LIMA
+
+NOME:
+CPF:
+DECLARAÇÃO DE AJUSTE ANUAL
+
+562.155.684-49
+
+IMPOSTO SOBRE A RENDA - PESSOA FÍSICA
+EXERCÍCIO 2025
+
+ANO-CALENDÁRIO 2024
+
+IDENTIFICAÇÃO DO CONTRIBUINTE
+
+Nome:
+
+CHARLES HAMILTON DOS SANTOS LIMA
+
+CPF:
+
+562.155.684-49
+
+Data de Nascimento:
+
+23/04/1971
+
+Possui cônjuge ou companheiro(a)? Sim
+
+Era residente no exterior e passou a ser residente no Brasil em 2024? Não
+
+Houve alteração de dados cadastrais? Não
+
+CPF do cônjuge ou companheiro(a): 666.835.994-91
+
+Um dos declarantes é pessoa com doença grave ou portadora de deficiência física ou mental?
+
+Não
+
+Endereço:
+
+Complemento:
+
+Município:
+
+CEP:
+
+E-mail:
+
+AVENIDA DEZESSETE DE AGOSTO
+
+APTO 2902
+
+RECIFE
+
+52061-540
+
+CHARLES.SANTOS.LIMA@GMAIL.COM
+
+Número:
+
+2483
+
+Bairro/Distrito: CASA FORTE
+
+UF:
+
+PE
+
+DDD/Telefone:
+
+(81) 3032-2540
+
+DDD/Celular:
+
+(81) 99432-4196
+
+Natureza da Ocupação:
+
+32 - SERVIDOR PÚBLICO DE AUTARQUIA OU FUNDAÇÃO ESTADUAL E DO DISTRITO FEDERAL
+
+Ocupação Principal:
+
+104 - MEMBRO DO MINISTÉRIO PÚBLICO (PROCURADOR E PROMOTOR)
+
+Tipo de declaração:
+
+Declaração de Ajuste Anual Original
+
+Nº do recibo da última declaração entregue do exercício de 2024:    34.25.02.77.82-87
+
+DECLARAÇÃO DE BENS E DIREITOS
+
+(Valores em Reais)
+
+Atualizou o valor de algum bem imóvel e pagou o ganho de capital até 16/12/2024 de acordo com a Lei nº 14.973/2024?
+
+Não
+
+BEM
+
+GRUPO
+
+CÓDIGO
+
+DISCRIMINAÇÃO
+
+6
+
+01
+
+01
+
+50% DOS DIREITOS REAIS RELAT AO APARTAMENTO
+2902 DO EDF MARGARIDA PONTES, AV 17 DE
+AGOSTO, 2483, RECIFE, PE, EM CONDOMINIO COM
+ANA JOEMIA MARQUES DA ROCHA, 666.835.994-91,
+MATRICULA 58.031, CARTORIO DO 2O OFICIO DO RI
+DO RECIFE, ADQ A CRISTIANO JOSE DE ARRUDA
+FALCAO FILHO - 748.546.744/15 E SORAYA MELO DE
+ARRUDA FALCAO -549.084.183-49 POR R$ 500.000,00,
+MAIS BENFEITORIAS REALIZADAS NO VALOR DE R$
+259.027,54
+
+105 - BRASIL
+
+Inscrição Municipal (IPTU):  7126026
+
+Logradouro: AV DEZESSETE DE AGOSTO
+
+Comp.: APTO 2902
+
+Município: RECIFE
+
+Área Total:
+
+234,4 m²
+
+Registrado no Cartório: Sim
+
+Matrícula: 58.031
+
+SITUAÇÃO EM
+
+31/12/2023
+
+31/12/2024
+
+379.513,78
+
+379.513,78
+
+Nº: 2483
+
+Bairro: MONTEIRO
+
+UF: PE
+
+CEP: 52061-540
+
+Data de Aquisição:
+
+  /  /
+
+Nome Cartório: 2O RI DO RECIFE
+
+Página 1 de 52
+
+CHARLES HAMILTON DOS SANTOS LIMA
+
+NOME:
+CPF:
+DECLARAÇÃO DE AJUSTE ANUAL
+
+562.155.684-49
+
+IMPOSTO SOBRE A RENDA - PESSOA FÍSICA
+EXERCÍCIO 2025
+
+ANO-CALENDÁRIO 2024
+
+DECLARAÇÃO DE BENS E DIREITOS
+
+(Valores em Reais)
+
+Atualizou o valor de algum bem imóvel e pagou o ganho de capital até 16/12/2024 de acordo com a Lei nº 14.973/2024?
+
+Não
+
+BEM
+
+GRUPO
+
+CÓDIGO
+
+DISCRIMINAÇÃO
+
+7
+
+02
+
+01
+
+AUTOMOVEL HONDA CRV EXL 2014 PLACA OYZ 0186,
+ADQUIRIDO A AUTOLINE HONDA COM ALIENACAO
+FIDUCIARIA EM FAVOR DO BANCO HONDA
+
+SITUAÇÃO EM
+
+31/12/2023
+
+31/12/2024
+
+122.000,00
+
+122.000,00
+
+105 - BRASIL
+
+RENAVAM:  01011936736
+
+8
+
+03
+
+01
+
+105 - BRASIL
+
+ITSA4 - 491 ACOES DA EMPRESA ITAUSA S.A.
+(ITAUSA), CODIGO DE NEGOCIACAO NA B3: ITSA4.
+CNPJ: 61.532.644/0001-15. CUSTO MEDIO UNITARIO
+DE R$ 10,6564
+
+19.399,67
+
+5.232,29
+
+15.067,26
+
+32.261,00
+
+22.545,00
+
+0,00
+
+56.287,84
+
+64.417,76
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ:  61.532.644/0001-15
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: ITSA4
+
+9
+
+03
+
+01
+
+PETR4 - 1000 ACOES DA EMPRESA PETROLEO
+BRASILEIRO S.A. PETROBRAS (PETROBRAS),
+CODIGO DE NEGOCIACAO NA B3: PETR4. CNPJ:
+33.000.167/0001-01. CUSTO MEDIO UNITARIO DE R$
+32,261
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ:  33.000.167/0001-01
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: PETR4
+
+10
+
+03
+
+01
+
+AESB3 - 1500 ACOES DA EMPRESA AES BRASIL
+ENERGIA S.A. (AES BRASIL), CODIGO DE
+NEGOCIACAO NA B3: AESB3. CNPJ: 37.663.076/0001-
+07. CUSTO MEDIO UNITARIO DE R$ 15,0571
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ:  37.663.076/0001-07
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: AESB3
+
+13
+
+03
+
+01
+
+VALE3 - 1100 ACOES DA EMPRESA VALE S.A. (VALE),
+CODIGO DE NEGOCIACAO NA B3: VALE3. CNPJ:
+33.592.510/0001-54. CUSTO MEDIO UNITARIO DE R$
+58,5616
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ:  33.592.510/0001-54
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: VALE3
+
+Página 2 de 52
+
+CHARLES HAMILTON DOS SANTOS LIMA
+
+NOME:
+CPF:
+DECLARAÇÃO DE AJUSTE ANUAL
+
+562.155.684-49
+
+IMPOSTO SOBRE A RENDA - PESSOA FÍSICA
+EXERCÍCIO 2025
+
+ANO-CALENDÁRIO 2024
+
+DECLARAÇÃO DE BENS E DIREITOS
+
+(Valores em Reais)
+
+Atualizou o valor de algum bem imóvel e pagou o ganho de capital até 16/12/2024 de acordo com a Lei nº 14.973/2024?
+
+Não
+
+SITUAÇÃO EM
+
+31/12/2023
+
+31/12/2024
+
+14.378,04
+
+20.207,55
+
+7.769,53
+
+13.059,11
+
+4.975,31
+
+7.865,30
+
+3.563,43
+
+3.563,43
+
+BEM
+
+GRUPO
+
+CÓDIGO
+
+DISCRIMINAÇÃO
+
+14
+
+03
+
+01
+
+PRIO3 - 500 ACOES DA EMPRESA PETRO RIO S.A.
+(PETRORIO), CODIGO DE NEGOCIACAO NA B3: PRIO3.
+CNPJ: 10.629.105/0001-68. CUSTO MEDIO UNITARIO
+DE R$ 40,4151
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ:  10.629.105/0001-68
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: PRIO3
+
+15
+
+03
+
+01
+
+ASML - 3,7208 ACOES DA EMPRESA ASML HOLDING
+NV NEGOCIADAS NA BOLSA DO PAIS ESTADOS
+UNIDOS ATRAVÉS DO CODIGO: ASML, ADQUIRIDAS
+PELAS CORRETORAS TASTYTRADE E TASTYWORKS
+E AVENUE . VALOR DE CUSTO EM DOLAR: US$
+2.480,71
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: ASML
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+104,67
+
+31,45
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+16
+
+03
+
+01
+
+DELL - 23,02985 ACOES DA EMPRESA DELL
+TECHNOLOGIES INC. - CLASS C SHARES
+NEGOCIADAS NA BOLSA DO PAIS ESTADOS UNIDOS
+ATRAVÉS DO CODIGO: DELL, ADQUIRIDAS PELAS
+CORRETORAS TASTYTRADE E TASTYWORKS E
+AVENUE . VALOR DE CUSTO EM DOLAR: US$ 1.465,12
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: DELL
+
+Aplicação Financeira
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+190,88
+
+57,24
+
+Lucros e Dividendos
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+17
+
+03
+
+01
+
+ENPH - 3,61481 ACOES DA EMPRESA ENPHASE
+ENERGY INC COM NEGOCIADAS NA BOLSA DO PAIS
+ESTADOS UNIDOS ATRAVES DO CODIGO: ENPH,
+ADQUIRIDAS PELAS CORRETORAS TASTYWORKS E
+AVENUE . VALOR DE CUSTO EM DOLAR: US$ 687,51
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: ENPH
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+0,00
+
+0,00
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+Página 3 de 52
+
+CHARLES HAMILTON DOS SANTOS LIMA
+
+NOME:
+CPF:
+DECLARAÇÃO DE AJUSTE ANUAL
+
+562.155.684-49
+
+IMPOSTO SOBRE A RENDA - PESSOA FÍSICA
+EXERCÍCIO 2025
+
+ANO-CALENDÁRIO 2024
+
+DECLARAÇÃO DE BENS E DIREITOS
+
+(Valores em Reais)
+
+Atualizou o valor de algum bem imóvel e pagou o ganho de capital até 16/12/2024 de acordo com a Lei nº 14.973/2024?
+
+Não
+
+SITUAÇÃO EM
+
+31/12/2023
+
+31/12/2024
+
+653,35
+
+0,00
+
+1.644,77
+
+0,00
+
+850,08
+
+0,00
+
+5.071,80
+
+5.071,80
+
+BEM
+
+GRUPO
+
+CÓDIGO
+
+DISCRIMINAÇÃO
+
+18
+
+03
+
+01
+
+ETSY - 0,5 ACOES DA EMPRESA ETSY INC COM
+NEGOCIADAS NA BOLSA DO PAIS ESTADOS UNIDOS
+ATRAVES DO CODIGO: ETSY, ADQUIRIDAS PELA
+CORRETORA AVENUE. VALOR DE CUSTO EM DOLAR:
+US$ 115,82
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: ETSY
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+-503,02
+
+0,00
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+19
+
+03
+
+01
+
+GOOG - 2,0974 ACOES DA EMPRESA ALPHABET INC
+CAP STK CL C NEGOCIADAS NA BOLSA DO PAIS
+ESTADOS UNIDOS ATRAVES DO CODIGO: GOOG,
+ADQUIRIDAS PELA CORRETORA AVENUE. VALOR DE
+CUSTO EM DOLAR: US$ 301,50
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: GOOG
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+-87,31
+
+0,00
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+20
+
+03
+
+01
+
+MRNA - 0,59 ACOES DA EMPRESA MODERNA INC
+COM NEGOCIADAS NA BOLSA DO PAIS ESTADOS
+UNIDOS ATRAVES DO CODIGO: MRNA, ADQUIRIDAS
+PELA CORRETORA AVENUE. VALOR DE CUSTO EM
+DOLAR: US$ 150,56
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: MRNA
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+-656,77
+
+0,00
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+21
+
+03
+
+01
+
+NVDA - 56,00303 ACOES DA EMPRESA NVIDIA
+CORPORATION NEGOCIADAS NA BOLSA DO PAIS
+ESTADOS UNIDOS ATRAVÉS DO CODIGO: NVDA,
+ADQUIRIDAS PELAS CORRETORAS AVENUE E
+TASTYWORKS . VALOR DE CUSTO EM DOLAR: US$
+968,48
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: NVDA
+
+Página 4 de 52
+
+CHARLES HAMILTON DOS SANTOS LIMA
+
+NOME:
+CPF:
+DECLARAÇÃO DE AJUSTE ANUAL
+
+562.155.684-49
+
+IMPOSTO SOBRE A RENDA - PESSOA FÍSICA
+EXERCÍCIO 2025
+
+ANO-CALENDÁRIO 2024
+
+DECLARAÇÃO DE BENS E DIREITOS
+
+(Valores em Reais)
+
+Atualizou o valor de algum bem imóvel e pagou o ganho de capital até 16/12/2024 de acordo com a Lei nº 14.973/2024?
+
+Não
+
+BEM
+
+GRUPO
+
+CÓDIGO
+
+DISCRIMINAÇÃO
+
+SITUAÇÃO EM
+
+31/12/2023
+
+31/12/2024
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+10,75
+
+3,27
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+22
+
+03
+
+01
+
+NVO - 9,54574 ACOES DA EMPRESA NOVO NORDISK
+A/S NEGOCIADAS NA BOLSA DO PAIS ESTADOS
+UNIDOS ATRAVES DO CODIGO: NVO, ADQUIRIDAS
+PELAS CORRETORAS TASTYWORKS E AVENUE .
+VALOR DE CUSTO EM DOLAR: US$ 542,52
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: NVO
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+71,68
+
+21,49
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+23
+
+03
+
+01
+
+SHOP - 0,69 ACOES DA EMPRESA SHOPIFY INC CL A
+NEGOCIADAS NA BOLSA DO PAIS ESTADOS UNIDOS
+ATRAVES DO CODIGO: SHOP, ADQUIRIDAS PELA
+CORRETORA AVENUE. VALOR DE CUSTO EM DOLAR:
+US$ 101,15
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: SHOP
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+-315,25
+
+0,00
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+24
+
+03
+
+01
+
+SONY - 1,61472 ACOES DA EMPRESA SONY GROUP
+CORPORATION SPONSORED ADR NEGOCIADAS NA
+BOLSA DO PAIS ESTADOS UNIDOS ATRAVES DO
+CODIGO: SONY, ADQUIRIDAS PELA CORRETORA
+AVENUE. VALOR DE CUSTO EM DOLAR: US$ 201,50
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: SONY
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+2,49
+
+0,38
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+2.886,73
+
+2.886,73
+
+575,31
+
+0,00
+
+1.137,23
+
+1.137,23
+
+Página 5 de 52
+
+CHARLES HAMILTON DOS SANTOS LIMA
+
+NOME:
+CPF:
+DECLARAÇÃO DE AJUSTE ANUAL
+
+562.155.684-49
+
+IMPOSTO SOBRE A RENDA - PESSOA FÍSICA
+EXERCÍCIO 2025
+
+ANO-CALENDÁRIO 2024
+
+DECLARAÇÃO DE BENS E DIREITOS
+
+(Valores em Reais)
+
+Atualizou o valor de algum bem imóvel e pagou o ganho de capital até 16/12/2024 de acordo com a Lei nº 14.973/2024?
+
+Não
+
+SITUAÇÃO EM
+
+31/12/2023
+
+31/12/2024
+
+815,11
+
+815,11
+
+2.916,45
+
+2.916,45
+
+1.400,67
+
+1.400,67
+
+2.070,90
+
+0,00
+
+BEM
+
+GRUPO
+
+CÓDIGO
+
+DISCRIMINAÇÃO
+
+25
+
+03
+
+01
+
+SQM - 3 ACOES DA EMPRESA CHEMICAL & MINING
+CO. OF CHILE INC. NEGOCIADAS NA BOLSA DO PAIS
+ESTADOS UNIDOS ATRAVES DO CODIGO: SQM,
+ADQUIRIDAS PELA CORRETORA AVENUE. VALOR DE
+CUSTO EM DOLAR: US$ 142,50
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: SQM
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+10,59
+
+3,18
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+26
+
+03
+
+01
+
+SYNA - 2,71328 ACOES DA EMPRESA SYNAPTICS INC.
+NEGOCIADAS NA BOLSA DO PAIS ESTADOS UNIDOS
+ATRAVES DO CODIGO: SYNA, ADQUIRIDAS PELA
+CORRETORA AVENUE. VALOR DE CUSTO EM DOLAR:
+US$ 569,52
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: SYNA
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+0,00
+
+0,00
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+27
+
+03
+
+01
+
+MPW - 16,8 ACOES DO REIT MEDICAL PPTYS TRUST
+INC COM NEGOCIADAS NA BOLSA DO PAIS ESTADOS
+UNIDOSS ATRAVES DO CODIGO: MPW, ADQUIRIDAS
+PELA CORRETORA INTERACTIVEBROKERS. VALOR
+DE CUSTO EM DOLAR: US$ 267,93
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: MPW
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+46,52
+
+14,00
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+28
+
+03
+
+01
+
+O - 6,05693 ACOES DO REIT REALTY INCOME
+CORPORATION NEGOCIADAS NA BOLSA DO PAIS
+ESTADOS UNIDOSS ATRAVES DO CODIGO: O,
+ADQUIRIDAS PELA CORRETORA TASTYWORKS.
+VALOR DE CUSTO EM DOLAR: US$ 394,56
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: O
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+14,29
+
+19,48
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+Página 6 de 52
+
+CHARLES HAMILTON DOS SANTOS LIMA
+
+NOME:
+CPF:
+DECLARAÇÃO DE AJUSTE ANUAL
+
+562.155.684-49
+
+IMPOSTO SOBRE A RENDA - PESSOA FÍSICA
+EXERCÍCIO 2025
+
+ANO-CALENDÁRIO 2024
+
+DECLARAÇÃO DE BENS E DIREITOS
+
+(Valores em Reais)
+
+Atualizou o valor de algum bem imóvel e pagou o ganho de capital até 16/12/2024 de acordo com a Lei nº 14.973/2024?
+
+Não
+
+SITUAÇÃO EM
+
+31/12/2023
+
+31/12/2024
+
+1.023,29
+
+0,00
+
+19.448,35
+
+3.863,90
+
+6.976,19
+
+9.165,83
+
+3.043,05
+
+3.043,05
+
+BEM
+
+GRUPO
+
+CÓDIGO
+
+DISCRIMINAÇÃO
+
+29
+
+03
+
+01
+
+REET - 7,52 ACOES DO REIT ISHARES TR GLOBAL
+REIT ETF NEGOCIADAS NA BOLSA DO PAIS ESTADOS
+UNIDOSS ATRAVES DO CODIGO: REET, ADQUIRIDAS
+PELA CORRETORA INTERACTIVEBROKERS. VALOR
+DE CUSTO EM DOLAR: US$ 200,94
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: REET
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+0,00
+
+0,00
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+30
+
+03
+
+01
+
+GGBR4 - 207 ACOES DA EMPRESA GERDAU S.A.
+(GERDAU), CODIGO DE NEGOCIACAO NA B3: GGBR4.
+CNPJ: 33.611.500/0001-19. CUSTO MEDIO UNITARIO
+DE R$ 18,666223,1528
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ:  33.611.500/0001-19
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: GGBR4
+
+31
+
+03
+
+01
+
+AAPL - 11,54431 ACOES DA EMPRESA APPLE INC.
+NEGOCIADAS NA BOLSA DO PAIS ESTADOS UNIDOS
+ATRAVÉS DO CODIGO: AAPL, ADQUIRIDAS PELAS
+CORRETORAS TASTYWORKS E AVENUE . VALOR DE
+CUSTO EM DOLAR: US$ 1.829,47
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: AAPL
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+60,09
+
+18,08
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+32
+
+03
+
+01
+
+BAC - 13,66901 ACOES DA EMPRESA BANK OF
+AMERICA CORP NEGOCIADAS NA BOLSA DO PAIS
+ESTADOS UNIDOS ATRAVES DO CODIGO: BAC,
+ADQUIRIDAS PELA CORRETORA AVENUE. VALOR DE
+CUSTO EM DOLAR: US$ 605,39
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: BAC
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+75,95
+
+22,69
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+Página 7 de 52
+
+CHARLES HAMILTON DOS SANTOS LIMA
+
+NOME:
+CPF:
+DECLARAÇÃO DE AJUSTE ANUAL
+
+562.155.684-49
+
+IMPOSTO SOBRE A RENDA - PESSOA FÍSICA
+EXERCÍCIO 2025
+
+ANO-CALENDÁRIO 2024
+
+DECLARAÇÃO DE BENS E DIREITOS
+
+(Valores em Reais)
+
+Atualizou o valor de algum bem imóvel e pagou o ganho de capital até 16/12/2024 de acordo com a Lei nº 14.973/2024?
+
+Não
+
+SITUAÇÃO EM
+
+31/12/2023
+
+31/12/2024
+
+1.987,41
+
+1.987,41
+
+941,97
+
+0,00
+
+1.338,57
+
+0,00
+
+2.747,99
+
+2.747,99
+
+BEM
+
+GRUPO
+
+CÓDIGO
+
+DISCRIMINAÇÃO
+
+33
+
+03
+
+01
+
+COST - 0,73588 ACOES DA EMPRESA COSTCO
+WHOLESALE CORP. NEGOCIADAS NA BOLSA DO PAIS
+ESTADOS UNIDOS ATRAVES DO CODIGO: COST,
+ADQUIRIDAS PELA CORRETORA AVENUE. VALOR DE
+CUSTO EM DOLAR: US$ 402,16
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: COST
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+71,54
+
+21,50
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+34
+
+03
+
+01
+
+CVS - 2 ACOES DA EMPRESA CVS HEALTH CORP
+COM NEGOCIADAS NA BOLSA DO PAIS ESTADOS
+UNIDOS ATRAVES DO CODIGO: CVS, ADQUIRIDAS
+PELA CORRETORA AVENUE. VALOR DE CUSTO EM
+DOLAR: US$ 204,00
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: CVS
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+-377,14
+
+0,00
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+35
+
+03
+
+01
+
+DEO - 1,20854 ACOES DA EMPRESA DIAGEO P L C
+SPON ADR NEW NEGOCIADAS NA BOLSA DO PAIS
+ESTADOS UNIDOS ATRAVES DO CODIGO: DEO,
+ADQUIRIDAS PELA CORRETORA AVENUE. VALOR DE
+CUSTO EM DOLAR: US$ 249,00
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: DEO
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+-465,97
+
+3,10
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+36
+
+03
+
+01
+
+DVN - 9,69015 ACOES DA EMPRESA DEVON ENERGY
+NEGOCIADAS NA BOLSA DO PAIS ESTADOS UNIDOS
+ATRAVES DO CODIGO: DVN, ADQUIRIDAS PELA
+CORRETORA AVENUE. VALOR DE CUSTO EM DOLAR:
+US$ 537,90
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: DVN
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+64,91
+
+19,51
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+Página 8 de 52
+
+CHARLES HAMILTON DOS SANTOS LIMA
+
+NOME:
+CPF:
+DECLARAÇÃO DE AJUSTE ANUAL
+
+562.155.684-49
+
+IMPOSTO SOBRE A RENDA - PESSOA FÍSICA
+EXERCÍCIO 2025
+
+ANO-CALENDÁRIO 2024
+
+DECLARAÇÃO DE BENS E DIREITOS
+
+(Valores em Reais)
+
+Atualizou o valor de algum bem imóvel e pagou o ganho de capital até 16/12/2024 de acordo com a Lei nº 14.973/2024?
+
+Não
+
+SITUAÇÃO EM
+
+31/12/2023
+
+31/12/2024
+
+22,60
+
+0,00
+
+1.006,17
+
+0,00
+
+2.410,62
+
+2.410,62
+
+849,82
+
+0,00
+
+BEM
+
+GRUPO
+
+CÓDIGO
+
+DISCRIMINAÇÃO
+
+37
+
+03
+
+01
+
+EBR - 0,66284 ACOES DA EMPRESA CENTRAIS
+ELETRICAS BRASILEIRAS SPONSORED ADR
+NEGOCIADAS NA BOLSA DO PAIS ESTADOS UNIDOS
+ATRAVES DO CODIGO: EBR, ADQUIRIDAS PELA
+CORRETORA TASTYWORKS. VALOR DE CUSTO EM
+DOLAR: US$ 4,44
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: EBR
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+0,00
+
+0,00
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+38
+
+03
+
+01
+
+EQNR - 6 ACOES DA EMPRESA EQUINOR ASA
+NEGOCIADAS NA BOLSA DO PAIS ESTADOS UNIDOS
+ATRAVES DO CODIGO: EQNR, ADQUIRIDAS PELA
+CORRETORA AVENUE. VALOR DE CUSTO EM DOLAR:
+US$ 198,93
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: EQNR
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+-121,78
+
+0,00
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+39
+
+03
+
+01
+
+F - 27,52686 ACOES DA EMPRESA FORD MOTOR
+COMPANY NEGOCIADAS NA BOLSA DO PAIS
+ESTADOS UNIDOS ATRAVES DO CODIGO: F,
+ADQUIRIDAS PELA CORRETORA AVENUE. VALOR DE
+CUSTO EM DOLAR: US$ 478,83
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: F
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+114,92
+
+34,47
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+40
+
+03
+
+01
+
+GOOGL - 1,035 ACOES DA EMPRESA ALPHABET INC.
+CLASS A NEGOCIADAS NA BOLSA DO PAIS ESTADOS
+UNIDOS ATRAVES DO CODIGO: GOOGL, ADQUIRIDAS
+PELA CORRETORA AVENUE. VALOR DE CUSTO EM
+DOLAR: US$ 150,07
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: GOOGL
+
+Página 9 de 52
+
+CHARLES HAMILTON DOS SANTOS LIMA
+
+NOME:
+CPF:
+DECLARAÇÃO DE AJUSTE ANUAL
+
+562.155.684-49
+
+IMPOSTO SOBRE A RENDA - PESSOA FÍSICA
+EXERCÍCIO 2025
+
+ANO-CALENDÁRIO 2024
+
+DECLARAÇÃO DE BENS E DIREITOS
+
+(Valores em Reais)
+
+Atualizou o valor de algum bem imóvel e pagou o ganho de capital até 16/12/2024 de acordo com a Lei nº 14.973/2024?
+
+Não
+
+BEM
+
+GRUPO
+
+CÓDIGO
+
+DISCRIMINAÇÃO
+
+SITUAÇÃO EM
+
+31/12/2023
+
+31/12/2024
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+-87,53
+
+0,00
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+41
+
+03
+
+01
+
+JPM - 1,66009 ACOES DA EMPRESA JPMORGAN
+CHASE & CO COM NEGOCIADAS NA BOLSA DO PAIS
+ESTADOS UNIDOS ATRAVES DO CODIGO: JPM,
+ADQUIRIDAS PELA CORRETORA AVENUE. VALOR DE
+CUSTO EM DOLAR: US$ 259,99
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: JPM
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+63,08
+
+0,00
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+42
+
+03
+
+01
+
+MAIN - 10,15397 ACOES DA EMPRESA MAIN STR CAP
+CORP COM NEGOCIADAS NA BOLSA DO PAIS
+ESTADOS UNIDOS ATRAVES DO CODIGO: MAIN,
+ADQUIRIDAS PELA CORRETORA TASTYWORKS.
+VALOR DE CUSTO EM DOLAR: US$ 376,52
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: MAIN
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+226,54
+
+68,10
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+43
+
+03
+
+01
+
+MSFT - 6,37508 ACOES DA EMPRESA MICROSOFT
+CORP COM NEGOCIADAS NA BOLSA DO PAIS
+ESTADOS UNIDOS ATRAVÉS DO CODIGO: MSFT,
+ADQUIRIDAS PELAS CORRETORAS TASTYTRADE E
+TASTYWORKS E AVENUE . VALOR DE CUSTO EM
+DOLAR: US$ 2.006,91
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: MSFT
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+98,92
+
+29,66
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+1.421,25
+
+0,00
+
+1.942,10
+
+1.942,10
+
+6.578,93
+
+10.248,53
+
+Página 10 de 52
+
+CHARLES HAMILTON DOS SANTOS LIMA
+
+NOME:
+CPF:
+DECLARAÇÃO DE AJUSTE ANUAL
+
+562.155.684-49
+
+IMPOSTO SOBRE A RENDA - PESSOA FÍSICA
+EXERCÍCIO 2025
+
+ANO-CALENDÁRIO 2024
+
+DECLARAÇÃO DE BENS E DIREITOS
+
+(Valores em Reais)
+
+Atualizou o valor de algum bem imóvel e pagou o ganho de capital até 16/12/2024 de acordo com a Lei nº 14.973/2024?
+
+Não
+
+SITUAÇÃO EM
+
+31/12/2023
+
+31/12/2024
+
+1.681,28
+
+0,00
+
+1.122,83
+
+0,00
+
+3.261,56
+
+3.261,56
+
+663,70
+
+0,00
+
+BEM
+
+GRUPO
+
+CÓDIGO
+
+DISCRIMINAÇÃO
+
+44
+
+03
+
+01
+
+MVO - 31,87965 ACOES DA EMPRESA MV OIL TR
+NEGOCIADAS NA BOLSA DO PAIS ESTADOS UNIDOS
+ATRAVES DO CODIGO: MVO, ADQUIRIDAS PELA
+CORRETORA TASTYWORKS. VALOR DE CUSTO EM
+DOLAR: US$ 326,64
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: MVO
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+164,90
+
+0,00
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+45
+
+03
+
+01
+
+PVL - 86,64205 ACOES DA EMPRESA PERMIANVILLE
+ROYALTY TRUST TRUST UNITS REPRESENTING
+BENEFICIAL INTRST IN THE TRUST NEGOCIADAS NA
+BOLSA DO PAIS ESTADOS UNIDOS ATRAVES DO
+CODIGO: PVL, ADQUIRIDAS PELA CORRETORA
+TASTYWORKS. VALOR DE CUSTO EM DOLAR: US$
+228,73
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: PVL
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+0,00
+
+0,00
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+46
+
+03
+
+01
+
+TSLA - 1,99962 ACOES DA EMPRESA TESLA INC COM
+NEGOCIADAS NA BOLSA DO PAIS ESTADOS UNIDOS
+ATRAVES DO CODIGO: TSLA, ADQUIRIDAS PELA
+CORRETORA AVENUE. VALOR DE CUSTO EM DOLAR:
+US$ 613,00
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: TSLA
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+0,00
+
+0,00
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+47
+
+03
+
+01
+
+UTG - 4,1436 ACOES DA EMPRESA REAVES UTILITY
+INCOME FUND COMMON SHARES OF BENEFICIAL
+INTEREST NEGOCIADAS NA BOLSA DO PAIS
+ESTADOS UNIDOS ATRAVES DO CODIGO: UTG,
+ADQUIRIDAS PELA CORRETORA TASTYWORKS.
+VALOR DE CUSTO EM DOLAR: US$ 129,11
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Página 11 de 52
+
+CHARLES HAMILTON DOS SANTOS LIMA
+
+NOME:
+CPF:
+DECLARAÇÃO DE AJUSTE ANUAL
+
+562.155.684-49
+
+IMPOSTO SOBRE A RENDA - PESSOA FÍSICA
+EXERCÍCIO 2025
+
+ANO-CALENDÁRIO 2024
+
+DECLARAÇÃO DE BENS E DIREITOS
+
+(Valores em Reais)
+
+Atualizou o valor de algum bem imóvel e pagou o ganho de capital até 16/12/2024 de acordo com a Lei nº 14.973/2024?
+
+Não
+
+BEM
+
+GRUPO
+
+CÓDIGO
+
+DISCRIMINAÇÃO
+
+SITUAÇÃO EM
+
+31/12/2023
+
+31/12/2024
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: UTG
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+0,00
+
+0,00
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+54
+
+03
+
+01
+
+AMER3 - 1000 ACOES DA EMPRESA AMERICANAS S.A
+(AMERICANAS), CODIGO DE NEGOCIACAO NA B3:
+AMER3. CNPJ: 00.776.574/0001-56. CUSTO MEDIO
+UNITARIO DE R$ 2,4744
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ:  00.776.574/0001-56
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: AMER3
+
+55
+
+03
+
+01
+
+CIEL3 - 2000 ACOES DA EMPRESA CIELO S.A. -
+INSTITUICAO DE PAGAMENTO (CIELO), CODIGO DE
+NEGOCIACAO NA B3: CIEL3. CNPJ: 01.027.058/0001-91.
+CUSTO MEDIO UNITARIO DE R$ 3,7809
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ:  01.027.058/0001-91
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: CIEL3
+
+56
+
+03
+
+01
+
+RECV3 - 100 ACOES DA EMPRESA
+PETRORECONCAVO S.A. (PETRORECONCA), CODIGO
+DE NEGOCIACAO NA B3: RECV3. CNPJ:
+03.342.704/0001-30. CUSTO MEDIO UNITARIO DE R$
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ:  03.342.704/0001-30
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: RECV3
+
+371
+
+03
+
+01
+
+AURE3 - 202 ACOES DA EMPRESA AUREN ENERGIA
+S.A. (AUREN), CODIGO DE NEGOCIACAO NA B3:
+AURE3. CNPJ: 28.594.234/0001-23. CUSTO MEDIO
+UNITARIO DE R$ 15,5251
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ:  28.594.234/0001-23
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: AURE3
+
+2.474,40
+
+0,00
+
+7.561,80
+
+0,00
+
+3.019,93
+
+3.019,93
+
+0,00
+
+3.136,07
+
+Página 12 de 52
+
+CHARLES HAMILTON DOS SANTOS LIMA
+
+NOME:
+CPF:
+DECLARAÇÃO DE AJUSTE ANUAL
+
+562.155.684-49
+
+IMPOSTO SOBRE A RENDA - PESSOA FÍSICA
+EXERCÍCIO 2025
+
+ANO-CALENDÁRIO 2024
+
+DECLARAÇÃO DE BENS E DIREITOS
+
+(Valores em Reais)
+
+Atualizou o valor de algum bem imóvel e pagou o ganho de capital até 16/12/2024 de acordo com a Lei nº 14.973/2024?
+
+Não
+
+SITUAÇÃO EM
+
+31/12/2023
+
+31/12/2024
+
+0,00
+
+4.917,48
+
+0,00
+
+10.452,15
+
+0,00
+
+21.962,65
+
+0,00
+
+15.240,45
+
+BEM
+
+GRUPO
+
+CÓDIGO
+
+DISCRIMINAÇÃO
+
+372
+
+03
+
+01
+
+CURY3 - 200 ACOES DA EMPRESA CURY
+CONSTRUTORA E INCORPORADORA S.A. (CURY S/A),
+CODIGO DE NEGOCIACAO NA B3: CURY3. CNPJ:
+08.797.760/0001-83. CUSTO MEDIO UNITARIO DE R$
+24,5874
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ:  08.797.760/0001-83
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: CURY3
+
+373
+
+03
+
+01
+
+KEPL3 - 900 ACOES DA EMPRESA KEPLER WEBER
+S.A. (KEPLER WEBER), CODIGO DE NEGOCIACAO NA
+B3: KEPL3. CNPJ: 91.983.056/0001-69. CUSTO MEDIO
+UNITARIO DE R$ 11,6135
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ:  91.983.056/0001-69
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: KEPL3
+
+374
+
+03
+
+01
+
+RENT3 - 500 ACOES DA EMPRESA LOCALIZA RENT A
+CAR S.A. (LOCALIZA), CODIGO DE NEGOCIACAO NA
+B3: RENT3. CNPJ: 16.670.085/0001-55. CUSTO MEDIO
+UNITARIO DE R$ 43,9253
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ:  16.670.085/0001-55
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: RENT3
+
+377
+
+03
+
+01
+
+ARM - 19 ACOES DA EMPRESA ARM NEGOCIADAS NA
+BOLSA DO PAIS ESTADOS UNIDOS ATRAVÉS DO
+CODIGO: ARM, ADQUIRIDAS PELA CORRETORA
+TASTYTRADE. VALOR DE CUSTO EM DOLAR: US$
+2.721,85
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: ARM
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+0,00
+
+0,00
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+Página 13 de 52
+
+CHARLES HAMILTON DOS SANTOS LIMA
+
+NOME:
+CPF:
+DECLARAÇÃO DE AJUSTE ANUAL
+
+562.155.684-49
+
+IMPOSTO SOBRE A RENDA - PESSOA FÍSICA
+EXERCÍCIO 2025
+
+ANO-CALENDÁRIO 2024
+
+DECLARAÇÃO DE BENS E DIREITOS
+
+(Valores em Reais)
+
+Atualizou o valor de algum bem imóvel e pagou o ganho de capital até 16/12/2024 de acordo com a Lei nº 14.973/2024?
+
+Não
+
+BEM
+
+GRUPO
+
+CÓDIGO
+
+DISCRIMINAÇÃO
+
+SITUAÇÃO EM
+
+31/12/2023
+
+31/12/2024
+
+1
+
+04
+
+01
+
+CEF - INFORMADO POR CNPJ 00.360.305/0001-04
+
+0,14
+
+0,14
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ:  00.360.305/0001-04
+
+Banco: 104       Agência: 1584       Conta: 000798201542-6
+
+11
+
+04
+
+01
+
+BCO SANTANDER - DEPOSITO EM CADERNETA DE
+POUPANCA
+
+0,20
+
+0,20
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ:  90.400.888/0001-42
+
+Banco: 033       Agência: 4016       Conta: 00060000757-2
+
+58
+
+04
+
+02
+
+TD/SANTANDER 2,05 TITULOS DE TESOURO IPCA+
+2026. CUSTO UNITARIO MEDIO DE CADA TITULO: R$
+3.197,0587 - INSTITUICAO: SANTANDER
+90.400.888/0001-42
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+7.491,92
+
+6.553,95
+
+CNPJ:  90.400.888/0001-42
+
+61
+
+04
+
+02
+
+105 - BRASIL
+
+TD/BB 24,54 TITULOS DE TESOURO IPCA+ 2035.
+CUSTO UNITARIO MEDIO DE CADA TITULO: R$
+1.247,42 - INSTITUICAO: BANCO DO BRASIL
+00.000.000/0001-91
+
+56.380,97
+
+30.611,77
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ:  00.000.000/0001-91
+
+62
+
+04
+
+02
+
+105 - BRASIL
+
+TD/BB 0,79 TITULOS DE TESOURO PREFIXADO 2025.
+CUSTO UNITARIO MEDIO DE CADA TITULO: R$ 756,43
+- INSTITUICAO: BB 00.000.000/0000-00
+
+718,03
+
+597,57
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ:  00.000.000/0001-91
+
+63
+
+04
+
+02
+
+105 - BRASIL
+
+TD/SANTANDER 5,13 TITULOS DE TESOURO
+PREFIXADO 2029. CUSTO UNITARIO MEDIO DE CADA
+TITULO: R$ 488,34 - INSTITUICAO: SANTANDER
+90.400.888/0001-42
+
+3.159,31
+
+2.505,18
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ:  90.400.888/0001-42
+
+Página 14 de 52
+
+CHARLES HAMILTON DOS SANTOS LIMA
+
+NOME:
+CPF:
+DECLARAÇÃO DE AJUSTE ANUAL
+
+562.155.684-49
+
+IMPOSTO SOBRE A RENDA - PESSOA FÍSICA
+EXERCÍCIO 2025
+
+ANO-CALENDÁRIO 2024
+
+DECLARAÇÃO DE BENS E DIREITOS
+
+(Valores em Reais)
+
+Atualizou o valor de algum bem imóvel e pagou o ganho de capital até 16/12/2024 de acordo com a Lei nº 14.973/2024?
+
+Não
+
+BEM
+
+GRUPO
+
+CÓDIGO
+
+DISCRIMINAÇÃO
+
+64
+
+04
+
+02
+
+TD/BB 0,6 TITULOS DE TESOURO IPCA+ COM JUROS
+SEMESTRAIS  2024. CUSTO UNITARIO MEDIO DE
+CADA TITULO: R$ 2.461,35 - INSTITUICAO BB
+00.000.000/0000-00
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+SITUAÇÃO EM
+
+31/12/2023
+
+31/12/2024
+
+2.553,37
+
+0,00
+
+CNPJ:  00.000.000/0001-91
+
+65
+
+04
+
+02
+
+105 - BRASIL
+
+TD/BB 1,48 TITULOS DE TESOURO SELIC 2027.
+CUSTO UNITARIO MEDIO DE CADA TITULO: R$
+12.4014 - INSTITUICAO: BB 00.000.000/0001-91
+
+15.638,32
+
+18.353,56
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ:  00.000.000/0001-91
+
+66
+
+04
+
+02
+
+105 - BRASIL
+
+TD/INTER 0,35 TITULOS DE TESOURO SELIC 2027.
+CUSTO UNITARIO MEDIO DE CADA TITULO: R$
+11.990,22 INSTITUICAO: BCO INTER 18.945.670/0001-
+46
+
+4.975,85
+
+4.196,57
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ:  18.945.670/0001-46
+
+67
+
+04
+
+02
+
+105 - BRASIL
+
+TD/SANTANDER 5,41 TITULOS DE TESOURO IPCA+
+2035. CUSTO UNITARIO MEDIO DE CADA TITULO: R$
+2.176,46 - INSTITUICAO: SANTANDER 90.400.888/0001-
+42
+
+2.343,48
+
+11.774,63
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ:  90.400.888/0001-42
+
+68
+
+04
+
+02
+
+105 - BRASIL
+
+TD/SANTANDER 1,35 TITULOS DE TESOURO SELIC
+2027. CUSTO UNITARIO MEDIO DE CADA TITULO: R$
+12.074,259 - INSTITUICAO: SANTANDER
+90.400.888/0001-42
+
+19.192,53
+
+16.300,25
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ:  90.400.888/0001-42
+
+Página 15 de 52
+
+CHARLES HAMILTON DOS SANTOS LIMA
+
+NOME:
+CPF:
+DECLARAÇÃO DE AJUSTE ANUAL
+
+562.155.684-49
+
+IMPOSTO SOBRE A RENDA - PESSOA FÍSICA
+EXERCÍCIO 2025
+
+ANO-CALENDÁRIO 2024
+
+DECLARAÇÃO DE BENS E DIREITOS
+
+(Valores em Reais)
+
+Atualizou o valor de algum bem imóvel e pagou o ganho de capital até 16/12/2024 de acordo com a Lei nº 14.973/2024?
+
+Não
+
+BEM
+
+GRUPO
+
+CÓDIGO
+
+DISCRIMINAÇÃO
+
+69
+
+04
+
+02
+
+TD/XP 1,11 TITULOS DE TESOURO IPCA+ 2026.
+CUSTO UNITARIO MEDIO DE CADA TITULO: R$
+3.126,721 - INSTITUICAO: XP 02.332.886/00001-04
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+SITUAÇÃO EM
+
+31/12/2023
+
+31/12/2024
+
+4.056,59
+
+3.470,66
+
+CNPJ:  02.332.886/0001-04
+
+70
+
+04
+
+02
+
+105 - BRASIL
+
+TD/XP  0,01 TITULOS DE TESOURO SELIC 2025.
+CUSTO UNITARIO MEDIO DE CADA TITULO: R$
+11.547,00 - INSTITUICAO: XP 02.332.886/0001-04
+
+142,73
+
+115,47
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ:  02.332.886/0001-04
+
+71
+
+04
+
+02
+
+105 - BRASIL
+
+TD/XP 4,13 TITULOS DE TESOURO SELIC 2027.
+CUSTO UNITARIO MEDIO DE CADA TITULO: R$
+11.560,99 - INSTITUICAO: XP 02.332.886/0001-04
+
+58.714,92
+
+47.746,87
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ:  02.332.886/0001-04
+
+72
+
+04
+
+02
+
+105 - BRASIL
+
+TD/C6  0,03 TITULOS DE TESOURO SELIC 2027.
+CUSTO UNITARIO MEDIO DE CADA TITULO: R$
+12.214,00 - INSTITUICAO: C6 31.782.495/0001-72
+
+426,48
+
+366,42
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ:  32.345.784/0001-86
+
+73
+
+04
+
+02
+
+CDB POS DI LIQUIDEZ DIARIA - BCO INTER
+
+683,00
+
+0,00
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Dependente
+
+CPF:
+
+704.929.394-62
+
+CNPJ:  00.416.968/0001-01
+
+75
+
+04
+
+02
+
+105 - BRASIL
+
+TD/INTER 2,85 TITULOS DE TESOURO IPCA+ 2029.
+CUSTO UNITARIO MEDIO DE CADA TITULO: R$
+3.159,7949 - INSTITUICAO: BANCO INTER
+18.945.670/0001-46
+
+9.005,42
+
+9.005,42
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ:  18.945.670/0001-46
+
+Página 16 de 52
+
+CHARLES HAMILTON DOS SANTOS LIMA
+
+NOME:
+CPF:
+DECLARAÇÃO DE AJUSTE ANUAL
+
+562.155.684-49
+
+IMPOSTO SOBRE A RENDA - PESSOA FÍSICA
+EXERCÍCIO 2025
+
+ANO-CALENDÁRIO 2024
+
+DECLARAÇÃO DE BENS E DIREITOS
+
+(Valores em Reais)
+
+Atualizou o valor de algum bem imóvel e pagou o ganho de capital até 16/12/2024 de acordo com a Lei nº 14.973/2024?
+
+Não
+
+BEM
+
+GRUPO
+
+CÓDIGO
+
+DISCRIMINAÇÃO
+
+76
+
+04
+
+02
+
+TD/INTER  0,05 TITULOS DE TD RENDA+ 2030 CUSTO
+UNITARIO MEDIO DE CADA TITULO: R$ 1.862,00 -
+INSTITUICAO: BANCO INTER 18.945.670/0001-46
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+SITUAÇÃO EM
+
+31/12/2023
+
+31/12/2024
+
+93,09
+
+93,09
+
+CNPJ:  18.945.670/0001-46
+
+77
+
+04
+
+02
+
+105 - BRASIL
+
+TD/XP  2,47 TITULOS DE TD RENDA+ 2030 CUSTO
+UNITARIO MEDIO DE CADA TITULO: R$ 1.841,26 -
+INSTITUICAO: INSTITUICAO: XP 02.332.886/0001-04
+
+4.599,04
+
+4.547,90
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ:  02.332.886/0001-04
+
+78
+
+04
+
+02
+
+105 - BRASIL
+
+TD/INTER 0,64 TITULOS DE TESOURO SELIC 2029.
+CUSTO UNITARIO MEDIO DE CADA TITULO: R$
+14.081,44 INSTITUICAO: BCO INTER 18.945.670/0001-
+46
+
+9.056,35
+
+9.012,12
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ:  18.945.670/0001-46
+
+79
+
+04
+
+02
+
+105 - BRASIL
+
+TD/XP 0,15 TITULOS DE TESOURO SELIC 2029.
+CUSTO UNITARIO MEDIO DE CADA TITULO: R$ -
+12.595,00 INSTITUICAO: XP 02.332.886/0001-04
+
+2.122,57
+
+1.889,25
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ:  02.332.886/0001-04
+
+214
+
+04
+
+02
+
+105 - BRASIL
+
+TD/BTG 2,50 TITULOS DE TESOURO IPCA+ 2035.
+CUSTO UNITARIO MEDIO DE CADA TITULO: R$
+2.259,47 - INSTITUICAO: BTG
+
+0,00
+
+5.648,67
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ:  30.306.294/0001-45
+
+215
+
+04
+
+02
+
+105 - BRASIL
+
+TD/SANTANDER 4,76 TITULOS DE TESOURO IPCA+
+2029. CUSTO UNITARIO MEDIO DE CADA TITULO: R$
+3.163,97 - INSTITUICAO: SANTANDER 90.400.888/0001-
+42
+
+0,00
+
+15.060,49
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ:  90.400.888/0001-42
+
+Página 17 de 52
+
+CHARLES HAMILTON DOS SANTOS LIMA
+
+NOME:
+CPF:
+DECLARAÇÃO DE AJUSTE ANUAL
+
+562.155.684-49
+
+IMPOSTO SOBRE A RENDA - PESSOA FÍSICA
+EXERCÍCIO 2025
+
+ANO-CALENDÁRIO 2024
+
+DECLARAÇÃO DE BENS E DIREITOS
+
+(Valores em Reais)
+
+Atualizou o valor de algum bem imóvel e pagou o ganho de capital até 16/12/2024 de acordo com a Lei nº 14.973/2024?
+
+Não
+
+BEM
+
+GRUPO
+
+CÓDIGO
+
+DISCRIMINAÇÃO
+
+216
+
+04
+
+02
+
+TD/SANTANDER 3,49 TITULOS DE TESOURO IPCA+
+2045. CUSTO UNITARIO MEDIO DE CADA TITULO: R$
+1.143,95 - INSTITUICAO: SANTANDER 90.400.888/0001-
+42
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+SITUAÇÃO EM
+
+31/12/2023
+
+31/12/2024
+
+0,00
+
+3.992,38
+
+CNPJ:  90.400.888/0001-42
+
+217
+
+04
+
+02
+
+105 - BRASIL
+
+TD/SANTANDER 5,13 TITULOS DE TESOURO
+PREFIXADO 2025. CUSTO UNITARIO MEDIO DE CADA
+TITULO: R$ 765,27 - INSTITUICAO: SANTANDER
+90.400.888/0001-42
+
+0,00
+
+688,74
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ:  90.400.888/0001-42
+
+218
+
+04
+
+02
+
+105 - BRASIL
+
+TD/SANTANDER 0,32 TITULOS DE TESOURO SELIC
+2029. CUSTO UNITARIO MEDIO DE CADA TITULO: R$
+14.260,91 - INSTITUICAO: SANTANDER
+90.400.888/0001-42
+
+0,00
+
+4.563,49
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ:  90.400.888/0001-42
+
+219
+
+04
+
+02
+
+105 - BRASIL
+
+TD/XP 0,49 TITULOS DE TESOURO IPCA+ 2035.
+CUSTO UNITARIO MEDIO DE CADA TITULO: R$
+2.175,61 INSTITUICAO: XP 02.332.886/00001-04
+
+0,00
+
+1.066,05
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ:  02.332.886/0001-04
+
+220
+
+04
+
+02
+
+SANTANDER CDB 4016-000010007218
+
+0,00
+
+699,55
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ:  90.400.888/0001-42
+
+221
+
+04
+
+02
+
+BB CDB RENDE FACIL
+
+0,00
+
+122.367,69
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ:  00.000.000/0001-91
+
+Página 18 de 52
+
+CHARLES HAMILTON DOS SANTOS LIMA
+
+NOME:
+CPF:
+DECLARAÇÃO DE AJUSTE ANUAL
+
+562.155.684-49
+
+IMPOSTO SOBRE A RENDA - PESSOA FÍSICA
+EXERCÍCIO 2025
+
+ANO-CALENDÁRIO 2024
+
+DECLARAÇÃO DE BENS E DIREITOS
+
+(Valores em Reais)
+
+Atualizou o valor de algum bem imóvel e pagou o ganho de capital até 16/12/2024 de acordo com a Lei nº 14.973/2024?
+
+Não
+
+BEM
+
+GRUPO
+
+CÓDIGO
+
+DISCRIMINAÇÃO
+
+SITUAÇÃO EM
+
+31/12/2023
+
+31/12/2024
+
+223
+
+04
+
+02
+
+CDB - SALDO REMUNERADO - AG 0020 CC 323272-5
+
+0,00
+
+10.499,05
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ:  30.306.294/0001-45
+
+225
+
+04
+
+02
+
+CDB - BANCO INTER - APLICACAO AUTOMATICA
+
+0,00
+
+3.487,34
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ:  00.416.968/0001-01
+
+83
+
+04
+
+04
+
+105 - BRASIL
+
+AAPL34 - 360 COTAS DO BDR APPLE, CODIGO DE
+NEGOCIACAO NA B3: AAPL34. CUSTO MEDIO
+UNITARIO DE R$ 60,5633
+
+21.534,16
+
+21.802,79
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: AAPL34
+
+84
+
+04
+
+04
+
+B1NT34 - 10 COTAS DO BDR BIONTECH SE, CODIGO
+DE NEGOCIACAO NA B3: B1NT34. CUSTO MEDIO
+UNITARIO DE R$ 234,13
+
+2.341,30
+
+0,00
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: B1NT34
+
+85
+
+04
+
+04
+
+MSFT34 - 130 COTAS DO BDR MICROSOFT, CODIGO
+DE NEGOCIACAO NA B3: MSFT34. CUSTO MEDIO
+UNITARIO DE R$ 76,0332
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: MSFT34
+
+86
+
+04
+
+04
+
+TSMC34 - 461 COTAS DO BDR TAIWANSMFAC,
+CODIGO DE NEGOCIACAO NA B3: TSMC34. CUSTO
+MEDIO UNITARIO DE R$ 132,8747
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: TSMC34
+
+10.763,84
+
+9.884,32
+
+16.515,25
+
+61.255,24
+
+Página 19 de 52
+
+CHARLES HAMILTON DOS SANTOS LIMA
+
+NOME:
+CPF:
+DECLARAÇÃO DE AJUSTE ANUAL
+
+562.155.684-49
+
+IMPOSTO SOBRE A RENDA - PESSOA FÍSICA
+EXERCÍCIO 2025
+
+ANO-CALENDÁRIO 2024
+
+DECLARAÇÃO DE BENS E DIREITOS
+
+(Valores em Reais)
+
+Atualizou o valor de algum bem imóvel e pagou o ganho de capital até 16/12/2024 de acordo com a Lei nº 14.973/2024?
+
+Não
+
+BEM
+
+GRUPO
+
+CÓDIGO
+
+DISCRIMINAÇÃO
+
+87
+
+04
+
+04
+
+XPBR31 - 20 COTAS DO BDR XP, CODIGO DE
+NEGOCIACAO NA B3: XPBR31. CUSTO MEDIO
+UNITARIO DE R$ 203,95
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: XPBR31
+
+88
+
+04
+
+04
+
+BEEFA821 - 1000 OPCOES DE CODIGO BEEFA821 DA
+EMPRESA MINERVA S.A. (BEEF3 / BEEFA821 /
+67.620.377/0001-14). CUSTO MEDIO UNITARIO DE R$
+0,1702
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: BEEFA821
+
+89
+
+04
+
+04
+
+BOVAA133 - 250 OPCOES DE CODIGO BOVAA133 DA
+EMPRESA ISHARES IBOVESPA FUNDO DE INDICE
+(BOVA11 / BOVAA133 / 10.406.511/0001-61). CUSTO
+MEDIO UNITARIO DE R$ 0,721
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: BOVAA133
+
+90
+
+04
+
+04
+
+BOVAB128 - 200 OPCOES DE CODIGO BOVAB128 DA
+EMPRESA ISHARES IBOVESPA FUNDO DE INDICE
+(BOVA11 / BOVAB128 / 10.406.511/0001-61). CUSTO
+MEDIO UNITARIO DE R$ 3,8151
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: BOVAB128
+
+91
+
+04
+
+04
+
+BOVAB129 - 200 OPCOES DE CODIGO BOVAB129 DA
+EMPRESA ISHARES IBOVESPA FUNDO DE INDICE
+(BOVA11 / BOVAB129 / 10.406.511/0001-61). CUSTO
+MEDIO UNITARIO DE R$ 3,2443
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: BOVAB129
+
+SITUAÇÃO EM
+
+31/12/2023
+
+31/12/2024
+
+4.079,00
+
+4.079,00
+
+170,20
+
+0,00
+
+180,25
+
+0,00
+
+763,02
+
+0,00
+
+648,86
+
+0,00
+
+Página 20 de 52
+
+CHARLES HAMILTON DOS SANTOS LIMA
+
+NOME:
+CPF:
+DECLARAÇÃO DE AJUSTE ANUAL
+
+562.155.684-49
+
+IMPOSTO SOBRE A RENDA - PESSOA FÍSICA
+EXERCÍCIO 2025
+
+ANO-CALENDÁRIO 2024
+
+DECLARAÇÃO DE BENS E DIREITOS
+
+(Valores em Reais)
+
+Atualizou o valor de algum bem imóvel e pagou o ganho de capital até 16/12/2024 de acordo com a Lei nº 14.973/2024?
+
+Não
+
+BEM
+
+GRUPO
+
+CÓDIGO
+
+DISCRIMINAÇÃO
+
+92
+
+04
+
+04
+
+BOVAN124 - 500 OPCOES DE CODIGO BOVAN124 DA
+EMPRESA ISHARES IBOVESPA FUNDO DE INDICE
+(BOVA11 / BOVAN124 / 10.406.511/0001-61). CUSTO
+MEDIO UNITARIO DE R$ 3,0441
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: BOVAN124
+
+93
+
+04
+
+04
+
+BRAPA237 - 1000 OPCOES DE CODIGO BRAPA237 DA
+EMPRESA BRADESPAR S.A. (BRAP4 / BRAPA237 /
+03.847.461/0001-92). CUSTO MEDIO UNITARIO DE R$
+0,6509
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: BRAPA237
+
+94
+
+04
+
+04
+
+BRAPB257 - 3000 OPCOES DE CODIGO BRAPB257 DA
+EMPRESA BRADESPAR S.A. (BRAP4 / BRAPB257 /
+03.847.461/0001-92). CUSTO MEDIO UNITARIO DE R$
+1,7877
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: BRAPB257
+
+95
+
+04
+
+04
+
+CIELA513 - 2000 OPCOES DE CODIGO CIELA513 DA
+EMPRESA CIELO S.A. - INSTITUICAO DE PAGAMENTO
+(CIEL3 / CIELA513 / 01.027.058/0001-91). CUSTO MEDIO
+UNITARIO DE R$ 0,0801
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: CIEALA513
+
+96
+
+04
+
+04
+
+CIELA523 - 2500 OPCOES DE CODIGO CIELA523 DA
+EMPRESA CIELO S.A. - INSTITUICAO DE PAGAMENTO
+(CIEL3 / CIELA523 / 01.027.058/0001-91). CUSTO MEDIO
+UNITARIO DE R$ 0,0981
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: CIELA523
+
+SITUAÇÃO EM
+
+31/12/2023
+
+31/12/2024
+
+1.522,05
+
+0,00
+
+650,90
+
+0,00
+
+5.363,10
+
+0,00
+
+160,20
+
+0,00
+
+245,25
+
+0,00
+
+Página 21 de 52
+
+CHARLES HAMILTON DOS SANTOS LIMA
+
+NOME:
+CPF:
+DECLARAÇÃO DE AJUSTE ANUAL
+
+562.155.684-49
+
+IMPOSTO SOBRE A RENDA - PESSOA FÍSICA
+EXERCÍCIO 2025
+
+ANO-CALENDÁRIO 2024
+
+DECLARAÇÃO DE BENS E DIREITOS
+
+(Valores em Reais)
+
+Atualizou o valor de algum bem imóvel e pagou o ganho de capital até 16/12/2024 de acordo com a Lei nº 14.973/2024?
+
+Não
+
+BEM
+
+GRUPO
+
+CÓDIGO
+
+DISCRIMINAÇÃO
+
+97
+
+04
+
+04
+
+GGBRA228 - 2500 OPCOES DE CODIGO GGBRA228 DA
+EMPRESA GERDAU S.A. (GGBR4 / GGBRA228 /
+33.611.500/0001-19). CUSTO MEDIO UNITARIO DE R$
+0,9012
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: GGBRA228
+
+98
+
+04
+
+04
+
+GGBRB232 - 4000 OPCOES DE CODIGO GGBRB232 DA
+EMPRESA GERDAU S.A. (GGBR4 / GGBRB232 /
+33.611.500/0001-19). CUSTO MEDIO UNITARIO DE R$
+1,6122
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: GGBRB232
+
+99
+
+04
+
+04
+
+GOAUA125 - 500 OPCOES DE CODIGO GOAUA125 DA
+EMPRESA METALURGICA GERDAU S.A. (GOAU4 /
+GOAUA125 / 92.690.783/0001-09). CUSTO MEDIO
+UNITARIO DE R$ 0,3905
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: GOAUA125
+
+100
+
+04
+
+04
+
+GOAUB115 - 500 OPCOES DE CODIGO GOAUB115 DA
+EMPRESA METALURGICA GERDAU S.A. (GOAU4 /
+GOAUB115 / 92.690.783/0001-09). CUSTO MEDIO
+UNITARIO DE R$ 0,6108
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: GOAUB115
+
+101
+
+04
+
+04
+
+PETRA375 - 400 OPCOES DE CODIGO PETRA375 DA
+EMPRESA PETROLEO BRASILEIRO S.A. PETROBRAS
+(PETR4 / PETRA375 / 33.000.167/0001-01). CUSTO
+MEDIO UNITARIO DE R$ 1,2717
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: PETRA375
+
+SITUAÇÃO EM
+
+31/12/2023
+
+31/12/2024
+
+2.253,00
+
+0,00
+
+6.448,80
+
+0,00
+
+195,25
+
+0,00
+
+305,40
+
+0,00
+
+508,68
+
+0,00
+
+Página 22 de 52
+
+CHARLES HAMILTON DOS SANTOS LIMA
+
+NOME:
+CPF:
+DECLARAÇÃO DE AJUSTE ANUAL
+
+562.155.684-49
+
+IMPOSTO SOBRE A RENDA - PESSOA FÍSICA
+EXERCÍCIO 2025
+
+ANO-CALENDÁRIO 2024
+
+DECLARAÇÃO DE BENS E DIREITOS
+
+(Valores em Reais)
+
+Atualizou o valor de algum bem imóvel e pagou o ganho de capital até 16/12/2024 de acordo com a Lei nº 14.973/2024?
+
+Não
+
+BEM
+
+GRUPO
+
+CÓDIGO
+
+DISCRIMINAÇÃO
+
+102
+
+04
+
+04
+
+PETRA383 - 1200 OPCOES DE CODIGO PETRA383 DA
+EMPRESA PETROLEO BRASILEIRO S.A. PETROBRAS
+(PETR4 / PETRA383 / 33.000.167/0001-01). CUSTO
+MEDIO UNITARIO DE R$ 1,0013
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: PETRA383
+
+103
+
+04
+
+04
+
+PETRA403 - 400 OPCOES DE CODIGO PETRA403 DA
+EMPRESA PETROLEO BRASILEIRO S.A. PETROBRAS
+(PETR4 / PETRA403 / 33.000.167/0001-01). CUSTO
+MEDIO UNITARIO DE R$ 0,6208
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: PETRA403
+
+104
+
+04
+
+04
+
+PETRI290 - 200 OPCOES DE CODIGO PETRI290 DA
+EMPRESA PETROLEO BRASILEIRO S.A. PETROBRAS
+(PETR4 / PETRI290 / 33.000.167/0001-01). CUSTO
+MEDIO UNITARIO DE R$ 16,0214
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: PETRI290
+
+105
+
+04
+
+04
+
+PETRM334 - 2500 OPCOES DE CODIGO PETRM334 DA
+EMPRESA PETROLEO BRASILEIRO S.A. PETROBRAS
+(PETR4 / PETRM334 / 33.000.167/0001-01). CUSTO
+MEDIO UNITARIO DE R$ 0,1001
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: PETRM334
+
+106
+
+04
+
+04
+
+PETRM358 - 400 OPCOES DE CODIGO PETRM358 DA
+EMPRESA PETROLEO BRASILEIRO S.A. PETROBRAS
+(PETR4 / PETRM358 / 33.000.167/0001-01). CUSTO
+MEDIO UNITARIO DE R$ 0,2603
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: PETRM358
+
+SITUAÇÃO EM
+
+31/12/2023
+
+31/12/2024
+
+1.201,56
+
+0,00
+
+248,32
+
+0,00
+
+3.204,28
+
+0,00
+
+250,25
+
+0,00
+
+104,12
+
+0,00
+
+Página 23 de 52
+
+CHARLES HAMILTON DOS SANTOS LIMA
+
+NOME:
+CPF:
+DECLARAÇÃO DE AJUSTE ANUAL
+
+562.155.684-49
+
+IMPOSTO SOBRE A RENDA - PESSOA FÍSICA
+EXERCÍCIO 2025
+
+ANO-CALENDÁRIO 2024
+
+DECLARAÇÃO DE BENS E DIREITOS
+
+(Valores em Reais)
+
+Atualizou o valor de algum bem imóvel e pagou o ganho de capital até 16/12/2024 de acordo com a Lei nº 14.973/2024?
+
+Não
+
+BEM
+
+GRUPO
+
+CÓDIGO
+
+DISCRIMINAÇÃO
+
+107
+
+04
+
+04
+
+PETRM364 - 2500 OPCOES DE CODIGO PETRM364 DA
+EMPRESA PETROLEO BRASILEIRO S.A. PETROBRAS
+(PETR4 / PETRM364 / 33.000.167/0001-01). CUSTO
+MEDIO UNITARIO DE R$ 0,3304
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: PETRM364
+
+108
+
+04
+
+04
+
+PRIOA430 - 400 OPCOES DE CODIGO PRIOA430 DA
+EMPRESA PETRO RIO S.A. (PRIO3 / PRIOA430 /
+10.629.105/0001-68).  CUSTO MEDIO UNITARIO DE R$
+1,9626
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: PRIOA430
+
+109
+
+04
+
+04
+
+PRIOA490 - 400 OPCOES DE CODIGO PRIOA490 DA
+EMPRESA PETRO RIO S.A. (PRIO3 / PRIOA490 /
+10.629.105/0001-68). CUSTO MEDIO UNITARIO DE R$
+0,9312
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: PRIOA490
+
+110
+
+04
+
+04
+
+PRIOB470 - 600 OPCOES DE CODIGO PRIOB470 DA
+EMPRESA PETRO RIO S.A. (PRIO3 / PRIOB470 /
+10.629.105/0001-68). CUSTO MEDIO UNITARIO DE R$
+2,7637
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: PRIOB470
+
+111
+
+04
+
+04
+
+PRIOM410 - 400 OPCOES DE CODIGO PRIOM410 DA
+EMPRESA PETRO RIO S.A. (PRIO3 / PRIOM410 /
+10.629.105/0001-68). CUSTO MEDIO UNITARIO DE R$
+1,3118
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: PRIOM410
+
+SITUAÇÃO EM
+
+31/12/2023
+
+31/12/2024
+
+826,00
+
+0,00
+
+785,04
+
+0,00
+
+372,48
+
+0,00
+
+1.658,22
+
+0,00
+
+524,72
+
+0,00
+
+Página 24 de 52
+
+CHARLES HAMILTON DOS SANTOS LIMA
+
+NOME:
+CPF:
+DECLARAÇÃO DE AJUSTE ANUAL
+
+562.155.684-49
+
+IMPOSTO SOBRE A RENDA - PESSOA FÍSICA
+EXERCÍCIO 2025
+
+ANO-CALENDÁRIO 2024
+
+DECLARAÇÃO DE BENS E DIREITOS
+
+(Valores em Reais)
+
+Atualizou o valor de algum bem imóvel e pagou o ganho de capital até 16/12/2024 de acordo com a Lei nº 14.973/2024?
+
+Não
+
+BEM
+
+GRUPO
+
+CÓDIGO
+
+DISCRIMINAÇÃO
+
+112
+
+04
+
+04
+
+VALEB776 - 600 OPCOES DE CODIGO VALEB776 DA
+EMPRESA VALE S.A. (VALE3 / VALEB776 /
+33.592.510/0001-54). CUSTO MEDIO UNITARIO DE R$
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: VALEB776
+
+SITUAÇÃO EM
+
+31/12/2023
+
+31/12/2024
+
+3.298,38
+
+0,00
+
+113
+
+04
+
+04
+
+WEGEA350 - 500 OPCOES DE CODIGO WEGEA350 DA
+EMPRESA WEG S.A. (WEGE3 / WEGEA350 /
+84.429.695/0001-11). CUSTO MEDIO UNITARIO DE R$
+
+715,95
+
+0,00
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: WEGEA350
+
+114
+
+04
+
+04
+
+WEGEA385 - 500 OPCOES DE CODIGO WEGEA385 DA
+EMPRESA WEG S.A. (WEGE3 / WEGEA385 /
+84.429.695/0001-11). CUSTO MEDIO UNITARIO DE R$
+
+110,15
+
+0,00
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: WEGEA385
+
+349
+
+04
+
+04
+
+ASML34 - 170 COTAS DO BDR ASML HOLD, CODIGO
+DE NEGOCIACAO NA B3: ASML34. CUSTO MEDIO
+UNITARIO DE R$ 82,9596
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: ASML34
+
+350
+
+04
+
+04
+
+D1EL34 - 56 COTAS DO BDR DELL TECHNOL, CODIGO
+DE NEGOCIACAO NA B3: D1EL34. CUSTO MEDIO
+UNITARIO DE R$ 746,1325
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: D1EL34
+
+351
+
+04
+
+04
+
+INBR32 - 640 COTAS DO BDR INTER CO, CODIGO DE
+NEGOCIACAO NA B3: INBR32. CUSTO MEDIO
+UNITARIO DE R$ 33,9956
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: INBR32
+
+Página 25 de 52
+
+0,00
+
+14.103,13
+
+0,00
+
+41.783,42
+
+0,00
+
+21.757,18
+
+CHARLES HAMILTON DOS SANTOS LIMA
+
+NOME:
+CPF:
+DECLARAÇÃO DE AJUSTE ANUAL
+
+562.155.684-49
+
+IMPOSTO SOBRE A RENDA - PESSOA FÍSICA
+EXERCÍCIO 2025
+
+ANO-CALENDÁRIO 2024
+
+DECLARAÇÃO DE BENS E DIREITOS
+
+(Valores em Reais)
+
+Atualizou o valor de algum bem imóvel e pagou o ganho de capital até 16/12/2024 de acordo com a Lei nº 14.973/2024?
+
+Não
+
+SITUAÇÃO EM
+
+31/12/2023
+
+31/12/2024
+
+0,00
+
+12.357,67
+
+0,00
+
+101.058,77
+
+0,00
+
+381,50
+
+0,00
+
+40,06
+
+0,00
+
+3.244,40
+
+0,00
+
+1.441,92
+
+BEM
+
+GRUPO
+
+CÓDIGO
+
+DISCRIMINAÇÃO
+
+352
+
+04
+
+04
+
+M2ST34 - 370 COTAS DO BDR MICROSTRATEG,
+CODIGO DE NEGOCIACAO NA B3: M2ST34. CUSTO
+MEDIO UNITARIO DE R$ 33,3991
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: M2ST34
+
+353
+
+04
+
+04
+
+NVDC34 - 6560 COTAS DO BDR NVIDIA CORP,
+CODIGO DE NEGOCIACAO NA B3: NVDC34. CUSTO
+MEDIO UNITARIO DE R$ 15,4053
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: NVDC34
+
+355
+
+04
+
+04
+
+ABEVA14 - 1000 OPCOES DE CODIGO ABEVA14 DA
+EMPRESA AMBEV S.A. (ABEV3 / ABEVA14 /
+07.526.557/0001-00). CUSTO MEDIO UNITARIO DE R$
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: ABEVA14
+
+356
+
+04
+
+04
+
+ABEVA152 - 200 OPCOES DE CODIGO ABEVA152 DA
+EMPRESA AMBEV S.A. (ABEV3 / ABEVA152 /
+07.526.557/0001-00). CUSTO MEDIO UNITARIO DE R$
+0,2003
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: ABEVA152
+
+357
+
+04
+
+04
+
+ABEVB125 - 4000 OPCOES DE CODIGO ABEVB125 DA
+EMPRESA AMBEV S.A. (ABEV3 / ABEVB125 /
+07.526.557/0001-00). CUSTO MEDIO UNITARIO DE R$
+0,8111
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: ABEVB125
+
+358
+
+04
+
+04
+
+ABEVB132 - 2400 OPCOES DE CODIGO ABEVB132 DA
+EMPRESA AMBEV S.A. (ABEV3 / ABEVB132 /
+07.526.557/0001-00). CUSTO MEDIO UNITARIO DE R$
+0,6008 0,00
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Página 26 de 52
+
+CHARLES HAMILTON DOS SANTOS LIMA
+
+NOME:
+CPF:
+DECLARAÇÃO DE AJUSTE ANUAL
+
+562.155.684-49
+
+IMPOSTO SOBRE A RENDA - PESSOA FÍSICA
+EXERCÍCIO 2025
+
+ANO-CALENDÁRIO 2024
+
+DECLARAÇÃO DE BENS E DIREITOS
+
+(Valores em Reais)
+
+Atualizou o valor de algum bem imóvel e pagou o ganho de capital até 16/12/2024 de acordo com a Lei nº 14.973/2024?
+
+Não
+
+SITUAÇÃO EM
+
+31/12/2023
+
+31/12/2024
+
+0,00
+
+2.303,00
+
+0,00
+
+3.805,00
+
+0,00
+
+1.782,40
+
+0,00
+
+90,12
+
+0,00
+
+731,00
+
+BEM
+
+GRUPO
+
+CÓDIGO
+
+DISCRIMINAÇÃO
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: ABEVB132
+
+359
+
+04
+
+04
+
+ABEVC12 - 2000 OPCOES DE CODIGO ABEVC12 DA
+EMPRESA AMBEV S.A. (ABEV3 / ABEVC12 /
+07.526.557/0001-00). CUSTO MEDIO UNITARIO DE R$
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: ABEVC12
+
+360
+
+04
+
+04
+
+ABEVF114 - 2000 OPCOES DE CODIGO ABEVF114 DA
+EMPRESA AMBEV S.A. (ABEV3 / ABEVF114 /
+07.526.557/0001-00). CUSTO MEDIO UNITARIO DE R$
+1,90250
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: ABEVF114
+
+361
+
+04
+
+04
+
+ABEVM152 - 2000 OPCOES DE CODIGO ABEVM152 DA
+EMPRESA AMBEV S.A. (ABEV3 / ABEVM152 /
+07.526.557/0001-00). CUSTO MEDIO UNITARIO DE R$
+0,8912
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: ABEVM152
+
+362
+
+04
+
+04
+
+B3SAA110 - 600 OPCOES DE CODIGO B3SAA110 DA
+EMPRESA B3 S.A.   BRASIL. BOLSA. BALCÃO (B3SA3 /
+B3SAA110 /09.346.601/0001-25). CUSTO MEDIO
+UNITARIO DE R$ 0,1502
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: B3SAA110
+
+363
+
+04
+
+04
+
+BEEFA520 - 1000 OPCOES DE CODIGO BEEFA520 DA
+EMPRESAMINERVA S.A. (BEEF3 / BEEFA520 /
+67.620.377/0001-14). CUSTO MEDIO UNITARIO DE R$
+0,731
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: BEEFA520
+
+Página 27 de 52
+
+CHARLES HAMILTON DOS SANTOS LIMA
+
+NOME:
+CPF:
+DECLARAÇÃO DE AJUSTE ANUAL
+
+562.155.684-49
+
+IMPOSTO SOBRE A RENDA - PESSOA FÍSICA
+EXERCÍCIO 2025
+
+ANO-CALENDÁRIO 2024
+
+DECLARAÇÃO DE BENS E DIREITOS
+
+(Valores em Reais)
+
+Atualizou o valor de algum bem imóvel e pagou o ganho de capital até 16/12/2024 de acordo com a Lei nº 14.973/2024?
+
+Não
+
+BEM
+
+GRUPO
+
+CÓDIGO
+
+DISCRIMINAÇÃO
+
+364
+
+04
+
+04
+
+BRAPB202 - 1500 OPCOES DE CODIGO BRAPB202 DA
+EMPRESA BRADESPAR S.A. (BRAP4 / BRAPB202 /
+03.847.461/0001-92). CUSTO MEDIO UNITARIO DE R$
+0,13
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: BRAPB202
+
+365
+
+04
+
+04
+
+BRAPC185 - 1000 OPCOES DE CODIGO BRAPC185 DA
+EMPRESA BRADESPAR S.A. (BRAP4 / BRAPC185 /
+03.847.461/0001-92). CUSTO MEDIO UNITARIO DE R$
+1,7521
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: BRAPC185
+
+366
+
+04
+
+04
+
+GGBRA202 - 600 OPCOES DE CODIGO GGBRA202 DA
+EMPRESA GERDAU S.A. (GGBR4 / GGBRA202 /
+33.611.500/0001-19). CUSTO MEDIO UNITARIO DE R$
+0,9713
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: GGBRA202
+
+367
+
+04
+
+04
+
+PETRA355 - 200 OPCOES DE CODIGO PETRA355 DA
+EMPRESA PETROLEO BRASILEIRO S.A. PETROBRAS
+(PETR4 / PETRA355 /33.000.167/0001-01). CUSTO
+MEDIO UNITARIO DE R$ 4,7063
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: PETRA355
+
+368
+
+04
+
+04
+
+PETRC35 - 200 OPCOES DE CODIGO PETRC35 DA
+EMPRESA PETROLEO BRASILEIRO S.A. PETROBRAS
+(PETR4 / PETRC35 / 33.000.167/0001-01). CUSTO
+MEDIO UNITARIO DE R$ 7,0093
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: PETRC35
+
+SITUAÇÃO EM
+
+31/12/2023
+
+31/12/2024
+
+0,00
+
+195,00
+
+0,00
+
+1.752,10
+
+0,00
+
+582,78
+
+0,00
+
+941,26
+
+0,00
+
+1.401,86
+
+Página 28 de 52
+
+CHARLES HAMILTON DOS SANTOS LIMA
+
+NOME:
+CPF:
+DECLARAÇÃO DE AJUSTE ANUAL
+
+562.155.684-49
+
+IMPOSTO SOBRE A RENDA - PESSOA FÍSICA
+EXERCÍCIO 2025
+
+ANO-CALENDÁRIO 2024
+
+DECLARAÇÃO DE BENS E DIREITOS
+
+(Valores em Reais)
+
+Atualizou o valor de algum bem imóvel e pagou o ganho de capital até 16/12/2024 de acordo com a Lei nº 14.973/2024?
+
+Não
+
+BEM
+
+GRUPO
+
+CÓDIGO
+
+DISCRIMINAÇÃO
+
+369
+
+04
+
+04
+
+PETRD344 - 200 OPCOES DE CODIGO PETRD344 DA
+EMPRESA PETROLEO BRASILEIRO S.A. PETROBRAS
+(PETR4 / PETRD344 / 33.000.167/0001-01). CUSTO
+MEDIO UNITARIO DE R$ 5,0066
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: PETRD344
+
+370
+
+04
+
+04
+
+VALEA630 - 300 OPCOES DE CODIGO VALEA630 DA
+EMPRESA VALE S.A. (VALE3 / VALEA630 /
+33.592.510/0001-54). CUSTO MÉDIO UNITARIO DE R$
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: VALEA630
+
+SITUAÇÃO EM
+
+31/12/2023
+
+31/12/2024
+
+0,00
+
+1.001,32
+
+0,00
+
+291,39
+
+164
+
+04
+
+99
+
+BB FUNDO RF REF DI PLUS AGIL - INSTITUICAO BB
+00.000.000/0001-91
+
+23.432,84
+
+0,00
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ:  00.000.000/0001-91
+
+169
+
+04
+
+99
+
+CALL BITO 06/21/24 14 - 1 OPCOES DE CODIGO CALL
+BITO 06/21/24 14 NEGOCIADAS NA BOLSA DO PAIS
+ESTADOS UNIDOS ATRAVES DO CODIGO: CALL BITO
+06/21/24 14, ADQUIRIDAS PELA CORRETORA
+TASTYWORKS. VALOR DE CUSTO EM DOLAR: US$
+351,12
+
+1.737,34
+
+0,00
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+0,00
+
+0,00
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+5
+
+06
+
+01
+
+XP - SALDO EM CONTA INVESTIMENTO INFORMADO
+POR CNPJ 02.332.886/0001-04
+
+5.082,21
+
+0,00
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ:  02.332.886/0001-04
+
+Banco: 102       Agência: 0001       Conta: 320816-9
+
+Conta Pagamento? Não
+
+Página 29 de 52
+
+CHARLES HAMILTON DOS SANTOS LIMA
+
+NOME:
+CPF:
+DECLARAÇÃO DE AJUSTE ANUAL
+
+562.155.684-49
+
+IMPOSTO SOBRE A RENDA - PESSOA FÍSICA
+EXERCÍCIO 2025
+
+ANO-CALENDÁRIO 2024
+
+DECLARAÇÃO DE BENS E DIREITOS
+
+(Valores em Reais)
+
+Atualizou o valor de algum bem imóvel e pagou o ganho de capital até 16/12/2024 de acordo com a Lei nº 14.973/2024?
+
+Não
+
+BEM
+
+GRUPO
+
+CÓDIGO
+
+DISCRIMINAÇÃO
+
+SITUAÇÃO EM
+
+31/12/2023
+
+31/12/2024
+
+48
+
+06
+
+01
+
+BCO INTER SALDO EM CONTA CORRENTE
+
+994,71
+
+3.843,63
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Dependente
+
+CPF:
+
+704.929.394-62
+
+CNPJ:  00.416.968/0001-01
+
+Banco: 077       Agência: 0001       Conta: 23608859-9
+
+Conta Pagamento? Não
+
+49
+
+06
+
+01
+
+BCO INTER - SALDO EM CONTA CORRENTE
+
+0,00
+
+1,14
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ:  00.416.968/0001-01
+
+Banco: 077       Agência: 0001       Conta: 23579130-0
+
+Conta Pagamento? Não
+
+50
+
+06
+
+01
+
+BCO INTER - SALDO NA CONTA GLOBAL DE
+INVESTIMENTOS - ACCOUNT NUMBER 8899436325
+
+58,43
+
+446,11
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Agência:        Conta:
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+0,00
+
+0,00
+
+Conta Pagamento? Não
+
+51
+
+06
+
+01
+
+AVENUE - SALDO DE US$ 53,28 NA AVENUE CASH
+LLC (CONTA BANCARIA)
+
+3,63
+
+329,89
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Agência:        Conta:
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+0,00
+
+0,00
+
+Conta Pagamento? Não
+
+52
+
+06
+
+01
+
+WISE - SALDO DE US$ 1063,64 NA WISE PAYMENTS
+LTD - CONTA 8311466892 SWIFT/BIC CMFGUS33
+
+5.148,76
+
+0,00
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Agência:        Conta:
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+0,00
+
+0,00
+
+Conta Pagamento? Não
+
+Página 30 de 52
+
+CHARLES HAMILTON DOS SANTOS LIMA
+
+NOME:
+CPF:
+DECLARAÇÃO DE AJUSTE ANUAL
+
+562.155.684-49
+
+IMPOSTO SOBRE A RENDA - PESSOA FÍSICA
+EXERCÍCIO 2025
+
+ANO-CALENDÁRIO 2024
+
+DECLARAÇÃO DE BENS E DIREITOS
+
+(Valores em Reais)
+
+Atualizou o valor de algum bem imóvel e pagou o ganho de capital até 16/12/2024 de acordo com a Lei nº 14.973/2024?
+
+Não
+
+BEM
+
+GRUPO
+
+CÓDIGO
+
+DISCRIMINAÇÃO
+
+53
+
+06
+
+01
+
+WISE PAYMENTS LTD - SALDO DE GBP 234,41  -
+CONTA 97208390 IBAN GB47 TRWI 2314 7097 2083 90
+
+628 - REINO UNIDO
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Agência:        Conta:
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+0,00
+
+0,00
+
+SITUAÇÃO EM
+
+31/12/2023
+
+31/12/2024
+
+1.443,00
+
+0,00
+
+Conta Pagamento? Não
+
+57
+
+06
+
+01
+
+SICREDI - DEPOSITO EM CONTA CORRENTE
+
+1,51
+
+1,51
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ:  41.180.092/0001-16
+
+Banco: 748       Agência: 2205       Conta: 04640-0
+
+Conta Pagamento? Não
+
+222
+
+06
+
+01
+
+BTG - SALDO EM CONTA CORRENTE
+
+0,00
+
+0,78
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ:  30.306.294/0001-45
+
+Banco: 208       Agência: 0020       Conta: 323272-5
+
+Conta Pagamento? Não
+
+224
+
+06
+
+01
+
+C6 - SALDO EM CONTA CORRENTE
+
+0,00
+
+363,94
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ:  31.872.495/0001-72
+
+Banco: 336       Agência: 0001       Conta: 1633418-3
+
+Conta Pagamento? Não
+
+151,56
+
+213,61
+
+30,50
+
+0,00
+
+165
+
+06
+
+99
+
+AVENUE SALDO DE US$ 34,50 NA CORRETORA
+AVENUE SECURITIES LLC (CONTA DE
+INVESTIMENTO)
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+0,00
+
+0,00
+
+166
+
+06
+
+99
+
+AVENUE SALDO EM CONTA DE PAGAMENTO NA
+AVENUE MEIOS DE PAGAMENTO LTDA, CNPJ
+28.444.640/0001-00
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ:  28.444.640/0001-00
+
+Página 31 de 52
+
+CHARLES HAMILTON DOS SANTOS LIMA
+
+NOME:
+CPF:
+DECLARAÇÃO DE AJUSTE ANUAL
+
+562.155.684-49
+
+IMPOSTO SOBRE A RENDA - PESSOA FÍSICA
+EXERCÍCIO 2025
+
+ANO-CALENDÁRIO 2024
+
+DECLARAÇÃO DE BENS E DIREITOS
+
+(Valores em Reais)
+
+Atualizou o valor de algum bem imóvel e pagou o ganho de capital até 16/12/2024 de acordo com a Lei nº 14.973/2024?
+
+Não
+
+BEM
+
+GRUPO
+
+CÓDIGO
+
+DISCRIMINAÇÃO
+
+167
+
+06
+
+99
+
+TASTYWORKS SALDO DE USD 396,68 EM CONTA
+INVESTIMENTO NA CORRETORA TASTYWORKS -
+ACCOUNT NUMBER 5WX0972214
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+0,00
+
+0,00
+
+168
+
+06
+
+99
+
+IKBR SALDO DE USD 256,00 EM CONTA
+INVESTIMENTO NA CORRETORA INTERACTIVE
+BROKERS - ACCOUNT NUMBER U8642062
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+0,00
+
+0,00
+
+SITUAÇÃO EM
+
+31/12/2023
+
+31/12/2024
+
+7.841,69
+
+0,00
+
+218,17
+
+0,00
+
+4
+
+07
+
+01
+
+TREND INB FIC FIRF SIMPLES
+
+51,16
+
+56,80
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ do Fundo:  37.910.132/0001-60
+
+74
+
+07
+
+02
+
+RZAG11 - 1244 COTAS DO FIAGRO BANCO GENIAL
+S.A. (FIAGRO RIZA), CODIGO DE NEGOCIACAO NA B3:
+RZAG11. CNPJ: 40.413.979/0001-44, ADMINISTRADORA
+DO FUNDO: BANCO GENIAL S.A.(45.246.410/0001-55).
+CUSTO MEDIO UNITARIO DE R$ 9,4597
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ do Fundo:  40.413.979/0001-44
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: RZAG11
+
+80
+
+07
+
+03
+
+RBVA11 - 50 COTAS DO FUNDO IMOBILIARIO FDO INV
+IMOB RIO BRAVO RENDA VAREJO - FII FII RIOB VA ,
+CODIGO DE NEGOCIACAO NA B3: RBVA11. CNPJ:
+15.576.907/0001-70, ADMINISTRADORA DO FUNDO:
+RIO BRAVO INVESTIMENTOS DTVM LTDA
+72.600.026/0001-81 . CUSTO MEDIO UNITARIO DE R$
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ do Fundo:  15.576.907/0001-70
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: RBVA11
+
+Página 32 de 52
+
+11.767,87
+
+11.767,87
+
+7.090,11
+
+7.090,11
+
+CHARLES HAMILTON DOS SANTOS LIMA
+
+NOME:
+CPF:
+DECLARAÇÃO DE AJUSTE ANUAL
+
+562.155.684-49
+
+IMPOSTO SOBRE A RENDA - PESSOA FÍSICA
+EXERCÍCIO 2025
+
+ANO-CALENDÁRIO 2024
+
+DECLARAÇÃO DE BENS E DIREITOS
+
+(Valores em Reais)
+
+Atualizou o valor de algum bem imóvel e pagou o ganho de capital até 16/12/2024 de acordo com a Lei nº 14.973/2024?
+
+Não
+
+BEM
+
+GRUPO
+
+CÓDIGO
+
+DISCRIMINAÇÃO
+
+81
+
+07
+
+03
+
+HFOF11 - 75 COTAS DO FUNDO IMOBILIARIO HEDGE
+TOP FOFII 3 FDO INV IMOB (FII HTOPFOF3), CODIGO
+DE NEGOCIACAO NA B3: HFOF11. CNPJ:
+18.307.582/0001-19, ADMINISTRADORA DO FUNDO:
+HEDGE INVESTMENTS DTVM LTDA.(07.253.654/0001-
+76). CUSTO MEDIO UNITARIO DE R$ 116,6703
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ do Fundo:  07.253.654/0001-76
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: HFOF11
+
+SITUAÇÃO EM
+
+31/12/2023
+
+31/12/2024
+
+8.750,27
+
+8.750,27
+
+2
+
+07
+
+04
+
+XP - BNP PARIBAS SMALL CAPS FIA
+
+5.000,00
+
+5.000,00
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ do Fundo:  11.108.013/0001-03
+
+Negociados em Bolsa: Não
+
+3
+
+07
+
+04
+
+XP - TREND BOLSA AMERICANA DOLAR FIM
+
+16.400,00
+
+16.400,00
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ do Fundo:  31.874.833/0001-05
+
+Negociados em Bolsa: Não
+
+82
+
+07
+
+04
+
+XP - EQUITAS SELECTION FIC FIA
+
+5.000,00
+
+0,00
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ do Fundo:  12.004.203/0001-35
+
+Negociados em Bolsa: Não
+
+129
+
+07
+
+06
+
+BOVA11 - 271 COTAS DO ETF ISHARES BOVA,
+CODIGO DE NEGOCIACAO NA B3: BOVA11,
+ADMINISTRADORA DO FUNDO: BANCO BNP PARIBAS
+BRASIL(01.522.368/0001-82). CUSTO MEDIO UNITARIO
+DE R$ 121,7799
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ do Fundo:  10.406.511/0001-61
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: BOVA11
+
+29.635,19
+
+33.002,35
+
+Página 33 de 52
+
+CHARLES HAMILTON DOS SANTOS LIMA
+
+NOME:
+CPF:
+DECLARAÇÃO DE AJUSTE ANUAL
+
+562.155.684-49
+
+IMPOSTO SOBRE A RENDA - PESSOA FÍSICA
+EXERCÍCIO 2025
+
+ANO-CALENDÁRIO 2024
+
+DECLARAÇÃO DE BENS E DIREITOS
+
+(Valores em Reais)
+
+Atualizou o valor de algum bem imóvel e pagou o ganho de capital até 16/12/2024 de acordo com a Lei nº 14.973/2024?
+
+Não
+
+SITUAÇÃO EM
+
+31/12/2023
+
+31/12/2024
+
+7.541,68
+
+15.853,94
+
+28.786,52
+
+87.171,82
+
+8.731,06
+
+56.184,18
+
+15.959,23
+
+15.959,23
+
+5.687,30
+
+0,00
+
+BEM
+
+GRUPO
+
+CÓDIGO
+
+DISCRIMINAÇÃO
+
+130
+
+07
+
+06
+
+HASH11 - 301 COTAS DO ETF HASHDEX, CODIGO DE
+NEGOCIACAO NA B3: HASH11, ADMINISTRADORA DO
+FUNDO: BANCO GENIAL S.A.(45.246.410/0001-55).
+CUSTO MEDIO UNITARIO DE R$ 52,6709
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ do Fundo:  45.246.410/0001-55
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: HASH11
+
+131
+
+07
+
+06
+
+NASD11 - 5629 COTAS DO ETF TREND NASDAQ,
+CODIGO DE NEGOCIACAO NA B3: NASD11,
+ADMINISTRADORA DO FUNDO: BANCO BNP PARIBAS
+BRASIL(01.522.368/0001-82). CUSTO MEDIO UNITARIO
+DE R$ 15,4862
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ do Fundo:  01.522.368/0001-82
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: NASD11
+
+132
+
+07
+
+06
+
+QBTC11 - 2339 COTAS DO ETF QR BITCOIN, CODIGO
+DE NEGOCIACAO NA B3: QBTC11, ADMINISTRADORA
+DO FUNDO: VORTX DTVM(22.610.500/0001-88). CUSTO
+MEDIO UNITARIO DE R$ 24,0206
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ do Fundo:  22.610.500/0001-88
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: QBTC11
+
+133
+
+07
+
+06
+
+QETH11 - 881 COTAS DO ETF QR ETHER, CODIGO DE
+NEGOCIACAO NA B3: QETH11, ADMINISTRADORA DO
+FUNDO: VORTX DTVM 22.610.500/0001-88 . CUSTO
+MEDIO UNITARIO DE R$ 18,1149
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ do Fundo:  22.610.500/0001-88
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: QETH11
+
+134
+
+07
+
+06
+
+XINA11 - 500 COTAS DO ETF TREND CHINA, CODIGO
+DE NEGOCIACAO NA B3: XINA11, ADMINISTRADORA
+DO FUNDO: BANCO BNP PARIBAS BRASIL
+01.522.368/0001-82 . CUSTO MEDIO UNITARIO DE R$
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ do Fundo:  38.542.870/0001-65
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: XINA11
+
+Página 34 de 52
+
+CHARLES HAMILTON DOS SANTOS LIMA
+
+NOME:
+CPF:
+DECLARAÇÃO DE AJUSTE ANUAL
+
+562.155.684-49
+
+IMPOSTO SOBRE A RENDA - PESSOA FÍSICA
+EXERCÍCIO 2025
+
+ANO-CALENDÁRIO 2024
+
+DECLARAÇÃO DE BENS E DIREITOS
+
+(Valores em Reais)
+
+Atualizou o valor de algum bem imóvel e pagou o ganho de capital até 16/12/2024 de acordo com a Lei nº 14.973/2024?
+
+Não
+
+BEM
+
+GRUPO
+
+CÓDIGO
+
+DISCRIMINAÇÃO
+
+135
+
+07
+
+06
+
+SMAL11 - 65 COTAS DO ETF ISHARES SMAL, CODIGO
+DE NEGOCIACAO NA B3: SMAL11, ADMINISTRADORA
+DO FUNDO: BANCO BNP PARIBAS
+BRASIL(01.522.368/0001-82). CUSTO MEDIO UNITARIO
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ do Fundo:  10.406.600/0001-08
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: SMAL11
+
+155
+
+07
+
+06
+
+BITH11 - 122 COTAS DO ETF BITH11, CODIGO DE
+NEGOCICAO NA B3: BITH11, ADMINISTRADORA DO
+FUNDO:BANCO GENIAL SA CNPJ 45.246.410/0001-55.
+CUSTO MEDIO UNITARIO DE R$ 56,04
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ do Fundo:  45.246.410/0001-55
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: BITH11
+
+354
+
+07
+
+06
+
+DOLA11 - 875 COTAS DO ETF BB ETF DOLAR, CODIGO
+DE NEGOCIACAO NA B3: DOLA11, ADMINISTRADORA
+DO FUNDO: (). CUSTO MEDIO UNITARIO DE R$
+10,2034
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ do Fundo:  55.620.015/0001-44
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: DOLA11
+
+116
+
+07
+
+07
+
+BODB11 - 201 COTAS DO FUNDO FIC FI
+BCNA(41.771.670/0001-99), CODIGO DE NEGOCIACAO
+NA B3: BODB11, ADMINISTRADORA DO FUNDO: BTG
+PACTUAL SERVIÇOS FINANCEIROS S.A.
+DTVM(59.281.253/0001-23). CUSTO MEDIO UNITARIO
+DE R$ 8,9145
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ do Fundo:  41.771.670/0001-99
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: BODB11
+
+SITUAÇÃO EM
+
+31/12/2023
+
+31/12/2024
+
+6.940,46
+
+6.940,46
+
+6.836,88
+
+0,00
+
+0,00
+
+8.927,98
+
+1.882,53
+
+1.791,81
+
+Página 35 de 52
+
+CHARLES HAMILTON DOS SANTOS LIMA
+
+NOME:
+CPF:
+DECLARAÇÃO DE AJUSTE ANUAL
+
+562.155.684-49
+
+IMPOSTO SOBRE A RENDA - PESSOA FÍSICA
+EXERCÍCIO 2025
+
+ANO-CALENDÁRIO 2024
+
+DECLARAÇÃO DE BENS E DIREITOS
+
+(Valores em Reais)
+
+Atualizou o valor de algum bem imóvel e pagou o ganho de capital até 16/12/2024 de acordo com a Lei nº 14.973/2024?
+
+Não
+
+SITUAÇÃO EM
+
+31/12/2023
+
+31/12/2024
+
+20.799,54
+
+22.718,66
+
+12.082,58
+
+7.798,59
+
+7.397,39
+
+7.397,39
+
+6.037,65
+
+6.037,65
+
+BEM
+
+GRUPO
+
+CÓDIGO
+
+DISCRIMINAÇÃO
+
+117
+
+07
+
+07
+
+IFRA11 - 227 COTAS DO FUNDO FDC ITAU
+IE(34.633.510/0001-18), CODIGO DE NEGOCIACAO NA
+B3: IFRA11, ADMINISTRADORA DO FUNDO: INTRAG
+DISTRIBUIDORA DE TÍTULOS E VALORES
+MOBILIÁRIOS LTDA(62.418.140/0001-31). CUSTO
+MEDIO UNITARIO DE R$ 100,0822
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ do Fundo:  34.633.510/0001-18
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: IFRA11
+
+118
+
+07
+
+07
+
+JURO11 - 82 COTAS DO FUNDO SPARTA
+INFRA(42.730.834/0001-00), CODIGO DE NEGOCIACAO
+NA B3: JURO11, ADMINISTRADORA DO FUNDO: BTG
+PACTUAL SERVIÇOS FINANCEIROS S/A
+DTVM(59.281.253/0001-23). CUSTO MEDIO UNITARIO
+DE R$ 95,1047
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ do Fundo:  42.730.834/0001-00
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: JURO11
+
+119
+
+07
+
+07
+
+KDIF11 - 57 COTAS DO FUNDO FDC
+KINEAINF(26.324.298/0001-89), CODIGO DE
+NEGOCIACAO NA B3: KDIF11, ADMINISTRADORA DO
+FUNDO: INTRAG DTVM LTDA(62.418.140/0001-31).
+CUSTO MEDIO UNITARIO DE R$ 129,7788
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ do Fundo:  26.324.298/0001-89
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: KDIF11
+
+120
+
+07
+
+07
+
+XPID11 - 74 COTAS DO FUNDO XP FIC FI-
+INFRA(37.404.867/0001-12), CODIGO DE NEGOCIACAO
+NA B3: XPID11, ADMINISTRADORA DO FUNDO:
+PLURAL S.A. BANCO MULTIPLO(45.246.410/0001-55).
+CUSTO MEDIO UNITARIO DE R$ 81,5899
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ do Fundo:  37.404.867/0001-12
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: XPID11
+
+Página 36 de 52
+
+CHARLES HAMILTON DOS SANTOS LIMA
+
+NOME:
+CPF:
+DECLARAÇÃO DE AJUSTE ANUAL
+
+562.155.684-49
+
+IMPOSTO SOBRE A RENDA - PESSOA FÍSICA
+EXERCÍCIO 2025
+
+ANO-CALENDÁRIO 2024
+
+DECLARAÇÃO DE BENS E DIREITOS
+
+(Valores em Reais)
+
+Atualizou o valor de algum bem imóvel e pagou o ganho de capital até 16/12/2024 de acordo com a Lei nº 14.973/2024?
+
+Não
+
+SITUAÇÃO EM
+
+31/12/2023
+
+31/12/2024
+
+55.260,97
+
+73.443,96
+
+25.149,27
+
+28.161,54
+
+9.946,86
+
+13.497,15
+
+32.752,89
+
+2.292,70
+
+12.963,73
+
+16.467,22
+
+BEM
+
+GRUPO
+
+CÓDIGO
+
+DISCRIMINAÇÃO
+
+125
+
+07
+
+07
+
+CDII11 - 710 COTAS DO FUNDO SPARTA
+CDII(48.973.783/0001-16), CODIGO DE NEGOCIACAO
+NA B3: CDII11, ADMINISTRADORA DO FUNDO: BTG
+PACTUAL SERVIÇOS FINANCEIROS S.A.
+DTVM(59.281.253/0001-23). CUSTO MEDIO UNITARIO
+DE R$ 103,4422
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ do Fundo:  48.973.783/0001-16
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: CDII11
+
+126
+
+07
+
+08
+
+B5P211 - 334 COTAS DO ETF B5P211, CODIGO DE
+NEGOCIACAO NA B3: B5P211, ADMINISTRADORA DO
+FUNDO: ITAÚ UNIBANCO S.A.(60.701.190/0001-04).
+CUSTO MEDIO UNITARIO DE R$ 84,316
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ do Fundo:  38.354.864/0001-84
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: B5P211
+
+127
+
+07
+
+08
+
+IMAB11 - 140 COTAS DO ETF IT NOW ID ETF IMA-B,
+CODIGO DE NEGOCIACAO NA B3: IMAB11,
+ADMINISTRADORA DO FUNDO: ITAÚ UNIBANCO
+S.A(60.701.190/0001-04). CUSTO MEDIO UNITARIO DE
+R$ 96,4082
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ do Fundo:  31.024.153/0001-00
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: IMAB11
+
+128
+
+07
+
+08
+
+LFTS11 - 21 COTAS DO ETF LFTS11 F11 INVESTO
+LFTS, CODIGO DE NEGOCIACAO NA B3: LFTS11,
+ADMINISTRADORA DO FUNDO: (). CUSTO MEDIO
+UNITARIO DE R$ 109,1763
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+CNPJ do Fundo:  45.823.821/0001-66
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: LFTS11
+
+115
+
+07
+
+10
+
+BDIF11 - 200 COTAS DO FUNDO FIC INFR
+BTG(40.502.607/0001-94), CODIGO DE NEGOCIACAO
+NA B3: BDIF11, ADMINISTRADORA DO FUNDO: BTG
+PACTUAL SERVICOS FINANCEIROS S.A.
+DISTRIBUIDORA DE TITULOS E VALORES
+MOBILIARIOS(59.281.253/0001-23). CUSTO MEDIO
+UNITARIO DE R$ 82,336192,5981
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Página 37 de 52
+
+CHARLES HAMILTON DOS SANTOS LIMA
+
+NOME:
+CPF:
+DECLARAÇÃO DE AJUSTE ANUAL
+
+562.155.684-49
+
+IMPOSTO SOBRE A RENDA - PESSOA FÍSICA
+EXERCÍCIO 2025
+
+ANO-CALENDÁRIO 2024
+
+DECLARAÇÃO DE BENS E DIREITOS
+
+(Valores em Reais)
+
+Atualizou o valor de algum bem imóvel e pagou o ganho de capital até 16/12/2024 de acordo com a Lei nº 14.973/2024?
+
+Não
+
+SITUAÇÃO EM
+
+31/12/2023
+
+31/12/2024
+
+2.134,95
+
+14.980,64
+
+2.722,87
+
+2.722,87
+
+55,22
+
+55,22
+
+BEM
+
+GRUPO
+
+CÓDIGO
+
+DISCRIMINAÇÃO
+
+CNPJ do Fundo:  40.502.607/0001-94
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: BDIF11
+
+136
+
+07
+
+99
+
+BITO - 140,0512 COTAS DO FUNDO ETF PROSHARES
+TRUST - PROSHARES BITCOIN STRATEGY ETF
+NEGOCIADAS NA BOLSA DO PAIS ESTADOS UNIDOS
+ATRAVÉS DO CODIGO: BITO, ADQUIRIDAS PELAS
+CORRETORAS TASTYTRADE E TASTYWORKS E
+INTER_USA . VALOR DE CUSTO EM DOLAR: US$
+2.790,07
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: BITO
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+0,00
+
+0,00
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+137
+
+07
+
+99
+
+DJD - 12,09718 COTAS DO FUNDO ETF INVESCO
+EXCHANGE- TRADED FUND TRUST INVESCO DOW
+JONES INDUSTRIAL AVG DIVIDEND ETF NEGOCIADAS
+NA BOLSA DO PAIS ESTADOS UNIDOS ATRAVES DO
+CODIGO: DJD, ADQUIRIDAS PELA CORRETORA
+TASTYWORKS. VALOR DE CUSTO EM DOLAR: US$
+514,99
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: DJD
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+101,54
+
+30,46
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+138
+
+07
+
+99
+
+EUFN - 0,66 COTAS DO FUNDO ETF ISHARES MSCI
+EUROPE FINANCIALS ETF NEGOCIADAS NA BOLSA
+DO PAIS ESTADOS UNIDOS ATRAVES DO CODIGO:
+EUFN, ADQUIRIDAS PELA CORRETORA
+INTERACTIVEBROKERS. VALOR DE CUSTO EM
+DOLAR: US$ 10,88
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: EUFN
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+4,64
+
+1,36
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+Página 38 de 52
+
+CHARLES HAMILTON DOS SANTOS LIMA
+
+NOME:
+CPF:
+DECLARAÇÃO DE AJUSTE ANUAL
+
+562.155.684-49
+
+IMPOSTO SOBRE A RENDA - PESSOA FÍSICA
+EXERCÍCIO 2025
+
+ANO-CALENDÁRIO 2024
+
+DECLARAÇÃO DE BENS E DIREITOS
+
+(Valores em Reais)
+
+Atualizou o valor de algum bem imóvel e pagou o ganho de capital até 16/12/2024 de acordo com a Lei nº 14.973/2024?
+
+Não
+
+SITUAÇÃO EM
+
+31/12/2023
+
+31/12/2024
+
+465,57
+
+465,57
+
+63,50
+
+63,50
+
+11.308,04
+
+11.308,04
+
+695,41
+
+695,41
+
+BEM
+
+GRUPO
+
+CÓDIGO
+
+DISCRIMINAÇÃO
+
+139
+
+07
+
+99
+
+EWN - 1,6 COTAS DO FUNDO ETF ISHARES MSCI
+NETHERLANDS ETF NEGOCIADAS NA BOLSA DO PAIS
+ESTADOS UNIDOS ATRAVES DO CODIGO: EWN,
+ADQUIRIDAS PELA CORRETORA AVENUE. VALOR DE
+CUSTO EM DOLAR: US$ 84,66
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: EWN
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+8,87
+
+2,67
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+140
+
+07
+
+99
+
+EWZ - 0,39 COTAS DO FUNDO ETF ISHARES INC MSCI
+BRAZIL ETF NEGOCIADAS NA BOLSA DO PAIS
+ESTADOS UNIDOS ATRAVES DO CODIGO: EWZ,
+ADQUIRIDAS PELA CORRETORA
+INTERACTIVEBROKERS. VALOR DE CUSTO EM
+DOLAR: US$ 12,45
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: EWZ
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+4,56
+
+1,39
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+141
+
+07
+
+99
+
+GOVT - 99,97135 COTAS DO FUNDO ETF ISHARES TR
+US TREAS BD ETF NEGOCIADAS NA BOLSA DO PAIS
+ESTADOS UNIDOS ATRAVES DO CODIGO: GOVT,
+ADQUIRIDAS PELAS CORRETORAS TASTYWORKS E
+INTER USA . VALOR DE CUSTO EM DOLAR: US$
+2.297,43
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: GOVT
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+395,13
+
+118,56
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+142
+
+07
+
+99
+
+IWM - 0,55 COTAS DO FUNDO ETF RUSSELL 2000
+ISHARES ETF NEGOCIADAS NA BOLSA DO PAIS
+ESTADOS UNIDOS ATRAVES DO CODIGO: IWM,
+ADQUIRIDAS PELA CORRETORA AVENUE. VALOR DE
+CUSTO EM DOLAR: US$ 123,23
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: IWM
+
+Página 39 de 52
+
+CHARLES HAMILTON DOS SANTOS LIMA
+
+NOME:
+CPF:
+DECLARAÇÃO DE AJUSTE ANUAL
+
+562.155.684-49
+
+IMPOSTO SOBRE A RENDA - PESSOA FÍSICA
+EXERCÍCIO 2025
+
+ANO-CALENDÁRIO 2024
+
+DECLARAÇÃO DE BENS E DIREITOS
+
+(Valores em Reais)
+
+Atualizou o valor de algum bem imóvel e pagou o ganho de capital até 16/12/2024 de acordo com a Lei nº 14.973/2024?
+
+Não
+
+BEM
+
+GRUPO
+
+CÓDIGO
+
+DISCRIMINAÇÃO
+
+SITUAÇÃO EM
+
+31/12/2023
+
+31/12/2024
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+7,67
+
+2,26
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+143
+
+07
+
+99
+
+KRBN - 24 COTAS DO FUNDO ETF KRANESHARES TR
+KRANESHARES GLOBAL CARBON ETF NEGOCIADAS
+NA BOLSA DO PAIS ESTADOS UNIDOS ATRAVES DO
+CODIGO: KRBN, ADQUIRIDAS PELAS CORRETORAS
+TASTYWORKS E AVENUE . VALOR DE CUSTO EM
+DOLAR: US$ 1.013,87
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: KRBN
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+-605,68
+
+0,00
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+144
+
+07
+
+99
+
+LQD - 2,17077 COTAS DO FUNDO ETF ISHARES TR
+IBOXX INV CP ETF NEGOCIADAS NA BOLSA DO PAIS
+ESTADOS UNIDOS ATRAVES DO CODIGO: LQD,
+ADQUIRIDAS PELAS CORRETORAS TASTYWORKS E
+AVENUE . VALOR DE CUSTO EM DOLAR: US$ 254,00
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: LQD
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+56,14
+
+16,87
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+145
+
+07
+
+99
+
+PDBC - 12 COTAS DO FUNDO ETF POWERSHARES DB
+OPTIMUM YIELD DIVERSIFIED COMMODITY
+STRATEGY PORTFOLIO NEGOCIADAS NA BOLSA DO
+PAIS ESTADOS UNIDOS ATRAVES DO CODIGO: PDBC,
+ADQUIRIDAS PELA CORRETORA INTERACTIVE
+BROKERS. VALOR DE CUSTO EM DOLAR: US$ 219,60
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: PDBC
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+42,77
+
+12,83
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+5.173,01
+
+0,00
+
+1.313,34
+
+1.313,34
+
+1.051,99
+
+1.051,99
+
+Página 40 de 52
+
+CHARLES HAMILTON DOS SANTOS LIMA
+
+NOME:
+CPF:
+DECLARAÇÃO DE AJUSTE ANUAL
+
+562.155.684-49
+
+IMPOSTO SOBRE A RENDA - PESSOA FÍSICA
+EXERCÍCIO 2025
+
+ANO-CALENDÁRIO 2024
+
+DECLARAÇÃO DE BENS E DIREITOS
+
+(Valores em Reais)
+
+Atualizou o valor de algum bem imóvel e pagou o ganho de capital até 16/12/2024 de acordo com a Lei nº 14.973/2024?
+
+Não
+
+SITUAÇÃO EM
+
+31/12/2023
+
+31/12/2024
+
+2.678,86
+
+2.678,86
+
+349,34
+
+349,34
+
+1.779,96
+
+1.779,96
+
+5.056,61
+
+0,00
+
+BEM
+
+GRUPO
+
+CÓDIGO
+
+DISCRIMINAÇÃO
+
+146
+
+07
+
+99
+
+QQQ - 1,585 COTAS DO FUNDO ETF INVESCO QQQ TR
+UNIT SER 1 NEGOCIADAS NA BOLSA DO PAIS
+ESTADOS UNIDOS ATRAVES DO CODIGO: QQQ,
+ADQUIRIDAS PELA CORRETORA
+INTERACTIVEBROKERS. VALOR DE CUSTO EM
+DOLAR: US$ 534,96
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: QQQ
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+27,57
+
+8,26
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+147
+
+07
+
+99
+
+SCHP - 1 COTAS DO FUNDO ETF SCHWAB US TIPS
+ETF NEGOCIADAS NA BOLSA DO PAIS ESTADOS
+UNIDOS ATRAVES DO CODIGO: SCHP, ADQUIRIDAS
+PELA CORRETORA AVENUE. VALOR DE CUSTO EM
+DOLAR: US$ 63,78
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: SCHP
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+8,64
+
+2,60
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+148
+
+07
+
+99
+
+SOXL - 11,06315 COTAS DO FUNDO ETF DIREXION
+SHS ETF TR DLY SCOND 3XBU NEGOCIADAS NA
+BOLSA DO PAIS ESTADOS UNIDOS ATRAVES DO
+CODIGO: SOXL, ADQUIRIDAS PELA CORRETORA
+TASTYWORKS. VALOR DE CUSTO EM DOLAR: US$
+379,73
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: SOXL
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+20,15
+
+6,13
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+149
+
+07
+
+99
+
+TLT - 10 COTAS DO FUNDO ETF ISHARES TR 20 YR TR
+BD ETF NEGOCIADAS NA BOLSA DO PAIS ESTADOS
+UNIDOS ATRAVES DO CODIGO: TLT, ADQUIRIDAS
+PELAS CORRETORAS INTER USA E TASTYWORKS E
+AVENUE . VALOR DE CUSTO EM DOLAR: US$ 995,22
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: TLT
+
+Página 41 de 52
+
+CHARLES HAMILTON DOS SANTOS LIMA
+
+NOME:
+CPF:
+DECLARAÇÃO DE AJUSTE ANUAL
+
+562.155.684-49
+
+IMPOSTO SOBRE A RENDA - PESSOA FÍSICA
+EXERCÍCIO 2025
+
+ANO-CALENDÁRIO 2024
+
+DECLARAÇÃO DE BENS E DIREITOS
+
+(Valores em Reais)
+
+Atualizou o valor de algum bem imóvel e pagou o ganho de capital até 16/12/2024 de acordo com a Lei nº 14.973/2024?
+
+Não
+
+BEM
+
+GRUPO
+
+CÓDIGO
+
+DISCRIMINAÇÃO
+
+SITUAÇÃO EM
+
+31/12/2023
+
+31/12/2024
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+0,00
+
+0,00
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+150
+
+07
+
+99
+
+UTWO - 30,04933 COTAS DO FUNDO ETF RBB FD INC
+US TREASURY 2 YEAR NOTE ETF NEGOCIADAS NA
+BOLSA DO PAIS ESTADOS UNIDOS ATRAVES DO
+CODIGO: UTWO, ADQUIRIDAS PELAS CORRETORAS
+TASTYWORKS E INTER USA . VALOR DE CUSTO EM
+DOLAR: US$ 1.459,74
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: UTWO
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+333,83
+
+100,16
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+151
+
+07
+
+99
+
+VNQ - 1,70294 COTAS DO FUNDO ETF VANGUARD
+INDEX FDS REAL ESTATE ETF NEGOCIADAS NA
+BOLSA DO PAIS ESTADOS UNIDOS ATRAVES DO
+CODIGO: VNQ, ADQUIRIDAS PELAS CORRETORAS
+TASTYWORKS E INTERACTIVEBROKERS . VALOR DE
+CUSTO EM DOLAR: US$ 155,72
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: VNQ
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+32,73
+
+9,84
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+152
+
+07
+
+99
+
+VOO - 23,73356 COTAS DO FUNDO ETF VANGUARD
+INDEX FDS S&P 500 ETF SHS NEGOCIADAS NA
+BOLSA DO PAIS ESTADOS UNIDOS ATRAVÉS DO
+CODIGO: VOO, ADQUIRIDAS PELAS CORRETORAS
+AVENUE E INTER USA E TASTYWORKS . VALOR DE
+CUSTO EM DOLAR: US$ 9.450,34
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: VOO
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+876,89
+
+263,06
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+7.427,23
+
+7.427,23
+
+794,40
+
+794,40
+
+34.226,34
+
+47.809,74
+
+Página 42 de 52
+
+CHARLES HAMILTON DOS SANTOS LIMA
+
+NOME:
+CPF:
+DECLARAÇÃO DE AJUSTE ANUAL
+
+562.155.684-49
+
+IMPOSTO SOBRE A RENDA - PESSOA FÍSICA
+EXERCÍCIO 2025
+
+ANO-CALENDÁRIO 2024
+
+DECLARAÇÃO DE BENS E DIREITOS
+
+(Valores em Reais)
+
+Atualizou o valor de algum bem imóvel e pagou o ganho de capital até 16/12/2024 de acordo com a Lei nº 14.973/2024?
+
+Não
+
+SITUAÇÃO EM
+
+31/12/2023
+
+31/12/2024
+
+710,67
+
+710,67
+
+1.593,15
+
+1.593,15
+
+1.501,57
+
+0,00
+
+1.023,29
+
+1.023,29
+
+BEM
+
+GRUPO
+
+CÓDIGO
+
+DISCRIMINAÇÃO
+
+153
+
+07
+
+99
+
+VTV - 1 COTAS DO FUNDO ETF VANGUARD INDEX
+FDS VALUE ETF NEGOCIADAS NA BOLSA DO PAIS
+ESTADOS UNIDOS ATRAVES DO CODIGO: VTV,
+ADQUIRIDAS PELA CORRETORA INTERACTIVE
+BROKERS. VALOR DE CUSTO EM DOLAR: US$ 150,00
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: VTV
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+21,69
+
+6,44
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+154
+
+07
+
+99
+
+VWO - 7,36 COTAS DO FUNDO ETF VANGUARD INTL
+EQUITY INDEX FDS FTSE EMR MKT NEGOCIADAS NA
+BOLSA DO PAIS ESTADOS UNIDOS ATRAVES DO
+CODIGO: VWO, ADQUIRIDAS PELA CORRETORA
+INTERACTIVEBROKERS. VALOR DE CUSTO EM
+DOLAR: US$ 308,13
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: VWO
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+61,86
+
+18,56
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+156
+
+07
+
+99
+
+IEF - 3 COTAS DO FUNDO ETF ISHARES TR
+BARCLAYS 7 10 YR NEGOCIADAS NA BOLSA DO PAIS
+ESTADOS UNIDOS ATRAVES DO CODIGO: IEF,
+ADQUIRIDAS PELA CORRETORA TASTYWORKS.
+VALOR DE CUSTO EM DOLAR: US$ 286,56
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: IEF
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+-14,38
+
+0,00
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+157
+
+07
+
+99
+
+REET - 7,52 COTAS DO FUNDO ETF ISHARES TR
+GLOBAL REIT ETF NEGOCIADAS NA BOLSA DO PAIS
+ESTADOS UNIDOS ATRAVES DO CODIGO: REET,
+ADQUIRIDAS PELA CORRETORA
+INTERACTIVEBROKERS. VALOR DE CUSTO EM
+DOLAR: US$ 200,94
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: REET
+
+Página 43 de 52
+
+CHARLES HAMILTON DOS SANTOS LIMA
+
+NOME:
+CPF:
+DECLARAÇÃO DE AJUSTE ANUAL
+
+562.155.684-49
+
+IMPOSTO SOBRE A RENDA - PESSOA FÍSICA
+EXERCÍCIO 2025
+
+ANO-CALENDÁRIO 2024
+
+DECLARAÇÃO DE BENS E DIREITOS
+
+(Valores em Reais)
+
+Atualizou o valor de algum bem imóvel e pagou o ganho de capital até 16/12/2024 de acordo com a Lei nº 14.973/2024?
+
+Não
+
+BEM
+
+GRUPO
+
+CÓDIGO
+
+DISCRIMINAÇÃO
+
+SITUAÇÃO EM
+
+31/12/2023
+
+31/12/2024
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+37,22
+
+11,13
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+158
+
+07
+
+99
+
+SOXX - 12,68258 COTAS DO FUNDO ETF ISHARES TR
+PHLX SEMICND ETF NEGOCIADAS NA BOLSA DO PAIS
+ESTADOS UNIDOS ATRAVÉS DO CODIGO: SOXX,
+ADQUIRIDAS PELA CORRETORA INTER USA. VALOR
+DE CUSTO EM DOLAR: US$ 2.499,96
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: SOXX
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+100,52
+
+30,14
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+159
+
+07
+
+99
+
+TBF - 2 COTAS DO FUNDO ETF PROSHARES SHORT
+20+ YEAR TREASURY ETF NEGOCIADAS NA BOLSA
+DO PAIS ESTADOS UNIDOS ATRAVES DO CODIGO:
+TBF, ADQUIRIDAS PELA CORRETORA TASTYWORKS.
+VALOR DE CUSTO EM DOLAR: US$ 43,20
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: TBF
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+0,00
+
+0,00
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+160
+
+07
+
+99
+
+TFLO - 10 COTAS DO FUNDO ETF ISHARES TR TRS
+FLT RT BD NEGOCIADAS NA BOLSA DO PAIS
+ESTADOS UNIDOS ATRAVES DO CODIGO: TFLO,
+ADQUIRIDAS PELAS CORRETORAS INTER USA E
+AVENUE . VALOR DE CUSTO EM DOLAR: US$ 506,30
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: TFLO
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+142,59
+
+42,60
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+2.432,28
+
+12.341,19
+
+227,38
+
+0,00
+
+2.398,24
+
+2.398,24
+
+Página 44 de 52
+
+CHARLES HAMILTON DOS SANTOS LIMA
+
+NOME:
+CPF:
+DECLARAÇÃO DE AJUSTE ANUAL
+
+562.155.684-49
+
+IMPOSTO SOBRE A RENDA - PESSOA FÍSICA
+EXERCÍCIO 2025
+
+ANO-CALENDÁRIO 2024
+
+DECLARAÇÃO DE BENS E DIREITOS
+
+(Valores em Reais)
+
+Atualizou o valor de algum bem imóvel e pagou o ganho de capital até 16/12/2024 de acordo com a Lei nº 14.973/2024?
+
+Não
+
+SITUAÇÃO EM
+
+31/12/2023
+
+31/12/2024
+
+4.272,71
+
+4.272,71
+
+5.733,97
+
+2.021,19
+
+0,00
+
+2.955,47
+
+1.154,82
+
+1.154,82
+
+BEM
+
+GRUPO
+
+CÓDIGO
+
+DISCRIMINAÇÃO
+
+161
+
+07
+
+99
+
+XLRE - 22 COTAS DO FUNDO ETF SELECT SECTOR
+SPDR TR RL EST SEL SEC NEGOCIADAS NA BOLSA
+DO PAIS ESTADOS UNIDOS ATRAVES DO CODIGO:
+XLRE, ADQUIRIDAS PELAS CORRETORAS INTER USA
+E TASTYWORKS . VALOR DE CUSTO EM DOLAR: US$
+831,15
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: XLRE
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+172,14
+
+51,67
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+162
+
+07
+
+99
+
+XSD - 5,67386 COTAS DO FUNDO ETF S&P
+SEMICONDUCTOR SPDR ETF NEGOCIADAS NA
+BOLSA DO PAIS ESTADOS UNIDOS ATRAVES DO
+CODIGO: XSD, ADQUIRIDAS PELA CORRETORA INTER
+USA. VALOR DE CUSTO EM DOLAR: US$ 1.138,71
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: XSD
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+320,73
+
+1,67
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+375
+
+07
+
+99
+
+BOXX - 5 COTAS DO FUNDO ETF BOXX NEGOCIADAS
+NA BOLSA DO PAIS ESTADOS UNIDOS ATRAVÉS DO
+CODIGO: BOXX, ADQUIRIDAS PELA CORRETORA
+AVENUE. VALOR DE CUSTO EM DOLAR: US$ 539,27
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: BOXX
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+803,08
+
+2,02
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+376
+
+07
+
+99
+
+SPDN - 15 COTAS DO FUNDO ETF SPDN
+NEGOCIADAS NA BOLSA DO PAIS ESTADOS UNIDOS
+ATRAVÉS DO CODIGO: SPDN, ADQUIRIDAS PELAS
+CORRETORAS INTER_USA E TASTYWORKS . VALOR
+DE CUSTO EM DOLAR: US$ 233,51
+
+249 - ESTADOS UNIDOS
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Negociados em Bolsa: Sim
+
+Código de Negociação: SPDN
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+48,95
+
+14,66
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+Página 45 de 52
+
+CHARLES HAMILTON DOS SANTOS LIMA
+
+NOME:
+CPF:
+DECLARAÇÃO DE AJUSTE ANUAL
+
+562.155.684-49
+
+IMPOSTO SOBRE A RENDA - PESSOA FÍSICA
+EXERCÍCIO 2025
+
+ANO-CALENDÁRIO 2024
+
+DECLARAÇÃO DE BENS E DIREITOS
+
+(Valores em Reais)
+
+Atualizou o valor de algum bem imóvel e pagou o ganho de capital até 16/12/2024 de acordo com a Lei nº 14.973/2024?
+
+Não
+
+BEM
+
+GRUPO
+
+CÓDIGO
+
+DISCRIMINAÇÃO
+
+12
+
+08
+
+01
+
+BTC - 0,68577949 UNIDADES DO CRIPTOATIVO
+BITCOIN (BTC) , ADQUIRIDAS PELAS CORRETORAS
+BINANCE (REAIS) E BINANCE E BINANCE.(DÓLAR) E
+LEDGER E MERCADOBITCOIN (18.213.434/0001-35) .
+CUSTO MEDIO UNITARIO = R$ 184.369,70578933
+
+105 - BRASIL
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+SITUAÇÃO EM
+
+31/12/2023
+
+31/12/2024
+
+85.861,90
+
+126.436,96
+
+Autocustodiante:
+
+Sim
+
+60
+
+08
+
+02
+
+249 - ESTADOS UNIDOS
+
+ETH - 0,2388409 UNIDADES DO CRIPTOATIVO
+ETHEREUM (ETH) , ADQUIRIDAS PELAS
+CORRETORAS LEDGER E BINANCE E TASTYWORKS .
+CUSTO MEDIO UNITARIO   R$ 9.753,05926305
+
+2.329,43
+
+2.329,43
+
+Bem ou direito pertencente ao:
+
+Titular
+
+CPF:
+
+562.155.684-49
+
+Autocustodiante:
+
+Não
+
+Código Altcoin: ETH
+
+Aplicação Financeira
+
+Lucro ou Prejuízo:
+
+Imposto Pago no Exterior:
+
+0,00
+
+0,00
+
+Lucros e Dividendos
+
+Valor Recebido:
+
+Imposto Pago Exterior/IRRF Brasil:
+
+0,00
+
+0,00
+
+59
+
+99
+
+02
+
+50% TITULO DE SOCIO PROPRIETARIO DE NO 41 -
+THE BRITISH COUNTRY CLUB - ADQUIRIDO A
+GUSTAVO MENELAU DE SOUZA, CPF 546.923.004-00
+
+105 - BRASIL
+
+95.000,00
+
+95.000,00
+
+121
+
+99
+
+07
+
+CREDITOS EM TRANSITO JUROS SOBRE CAPITAL
+PROPRIO A RECEBER DE ITSA4 - ITAUSA S.A. ITAUSA
+. CNPJ: 61.532.644/0001-15
+
+33,37
+
+61,12
+
+105 - BRASIL
+
+CNPJ:  61.532.644/0001-15
+
+122
+
+99
+
+07
+
+105 - BRASIL
+
+CNPJ:  33.000.167/0001-01
+
+CREDITOS EM TRANSITO REEMBOLSO DE
+PROVENTOS A RECEBER DE PETR4 - PETROLEO
+BRASILEIRO S.A. PETROBRAS PETROBRAS . CNPJ:
+33.000.167/0001-01
+
+780,60
+
+1.247,52
+
+Página 46 de 52
+
+CHARLES HAMILTON DOS SANTOS LIMA
+
+NOME:
+CPF:
+DECLARAÇÃO DE AJUSTE ANUAL
+
+562.155.684-49
+
+IMPOSTO SOBRE A RENDA - PESSOA FÍSICA
+EXERCÍCIO 2025
+
+ANO-CALENDÁRIO 2024
+
+DECLARAÇÃO DE BENS E DIREITOS
+
+(Valores em Reais)
+
+Atualizou o valor de algum bem imóvel e pagou o ganho de capital até 16/12/2024 de acordo com a Lei nº 14.973/2024?
+
+Não
+
+BEM
+
+GRUPO
+
+CÓDIGO
+
+DISCRIMINAÇÃO
+
+123
+
+99
+
+07
+
+CREDITOS EM TRANSITO AMORTIZACAO A RECEBER
+DE XPID11 - XP FUNDO DE INVESTIMENTO EM COTAS
+DE FUNDOS INCENTIVADOS DE INVESTIMENTO EM
+INFRAESTRUTURA RENDA FIXA XP FIC FI-INFRA .
+CNPJ: 37.404.867/0001-12
+
+SITUAÇÃO EM
+
+31/12/2023
+
+31/12/2024
+
+88,80
+
+0,00
+
+105 - BRASIL
+
+CNPJ:  37.404.867/0001-12
+
+124
+
+99
+
+07
+
+105 - BRASIL
+
+CNPJ:  01.027.058/0001-91
+
+378
+
+99
+
+07
+
+105 - BRASIL
+
+CNPJ:  03.847.461/0001-92
+
+379
+
+99
+
+07
+
+105 - BRASIL
+
+CNPJ:  33.000.167/0001-01
+
+380
+
+99
+
+07
+
+105 - BRASIL
+
+CNPJ:  33.000.167/0001-01
+
+381
+
+99
+
+07
+
+105 - BRASIL
+
+CNPJ:  33.592.510/0001-54
+
+CREDITOS EM TRANSITO (JUROS SOBRE CAPITAL
+PROPRIO) A RECEBER DE CIEL3 - CIELO S.A. -
+INSTITUICAO DE PAGAMENTO(CIELO). CNPJ:
+01.027.058/0001-91
+
+113,05
+
+0,00
+
+CRÉDITOS EM TRÂNSITO (JUROS SOBRE CAPITAL
+PRÓPRIO) A RECEBER DE BRAP4 - BRADESPAR
+S.A.(BRADESPAR). CNPJ: 03.847.461/0001-92
+
+0,00
+
+529,75
+
+CRÉDITOS EM TRÂNSITO (RENDIMENTOS
+TRIBUTADOS) A RECEBER DE PETR4 - PETROLEO
+BRASILEIRO S.A. PETROBRAS(PETROBRAS). CNPJ:
+33.000.167/0001-01
+
+0,00
+
+17,79
+
+CRÉDITOS EM TRÂNSITO (JUROS SOBRE CAPITAL
+PRÓPRIO) A RECEBER DE PETR4 - PETROLEO
+BRASILEIRO S.A. PETROBRAS(PETROBRAS). CNPJ:
+33.000.167/0001-01
+
+0,00
+
+458,76
+
+CRÉDITOS EM TRÂNSITO (JUROS SOBRE CAPITAL
+PRÓPRIO) A RECEBER DE VALE3 - VALE S.A.(VALE).
+CNPJ: 33.592.510/0001-54
+
+0,00
+
+663,68
+
+Página 47 de 52
+
+CHARLES HAMILTON DOS SANTOS LIMA
+
+NOME:
+CPF:
+DECLARAÇÃO DE AJUSTE ANUAL
+
+562.155.684-49
+
+IMPOSTO SOBRE A RENDA - PESSOA FÍSICA
+EXERCÍCIO 2025
+
+ANO-CALENDÁRIO 2024
+
+DECLARAÇÃO DE BENS E DIREITOS
+
+(Valores em Reais)
+
+Atualizou o valor de algum bem imóvel e pagou o ganho de capital até 16/12/2024 de acordo com a Lei nº 14.973/2024?
+
+Não
+
+BEM
+
+GRUPO
+
+CÓDIGO
+
+DISCRIMINAÇÃO
+
+382
+
+99
+
+07
+
+CRÉDITOS EM TRÂNSITO (JUROS SOBRE CAPITAL
+PRÓPRIO) A RECEBER DE WEGE3 - WEG S.A.(WEG).
+CNPJ: 84.429.695/0001-11
+
+SITUAÇÃO EM
+
+31/12/2023
+
+31/12/2024
+
+0,00
+
+35,73
+
+CRÉDITOS EM TRÂNSITO (JUROS SOBRE CAPITAL
+PRÓPRIO) A RECEBER DE RENT3 - LOCALIZA RENT A
+CAR S.A.(LOCALIZA). CNPJ: 16.670.085/0001-55
+
+0,00
+
+128,65
+
+CRÉDITOS EM TRÂNSITO (AMORTIZAÇÃO) A
+RECEBER DE BODB11 - BOCAINA INFRA(FIC FI BCNA).
+CNPJ: 41.771.670/0001-99
+
+0,00
+
+27,10
+
+SICREDI - CONTA CAPITAL JUNTO A COOPERATIVA
+DE CREDITO SINCREDI PERNAMBUCO -
+01.146.333/0001-84 ANTIGA JURISCOOPE   CNPJ
+04.334.337/0001-96
+
+24.647,20
+
+28.805,41
+
+105 - BRASIL
+
+CNPJ:  84.429.695/0001-11
+
+383
+
+99
+
+07
+
+105 - BRASIL
+
+CNPJ:  16.670.085/0001-55
+
+384
+
+99
+
+07
+
+105 - BRASIL
+
+CNPJ:  41.771.670/0001-99
+
+163
+
+99
+
+07
+
+105 - BRASIL
+
+CNPJ:  04.334.337/0001-96
+
+TOTAL
+
+DÍVIDAS E ÔNUS REAIS
+
+CÓDIGO
+
+DISCRIMINAÇÃO
+
+1.728.142,92
+
+2.238.650,06
+
+SITUAÇÃO EM
+31/12/2023
+
+SITUAÇÃO EM 31/12/2024
+
+(Valores em Reais)
+
+VALOR PAGO
+EM 2024
+
+16
+
+16
+
+16
+
+16
+
+POSICAO VENDIDA DE BEEFM751 - 1000 OPCOES DE
+CODIGO BEEFM751 DA EMPRESA MINERVA S.A. (BEEF3
+/ BEEFM751 / 67.620.377/0001-14). CUSTO MEDIO
+UNITARIO DE R$ 0,2497
+
+POSICAO VENDIDA DE BOVAB122 - 200 OPCOES DE
+CODIGO BOVAB122 DA EMPRESA ISHARES IBOVESPA
+FUNDO DE INDICE (BOVA11 / BOVAB122 /
+10.406.511/0001-61). CUSTO MEDIO UNITARIO DE R$
+
+POSICAO VENDIDA DE BOVAB124 - 200 OPCOES DE
+CODIGO BOVAB124 DA EMPRESA  ISHARES IBOVESPA
+FUNDO DE INDICE (BOVA11 / BOVAB124 /
+10.406.511/0001-61). CUSTO MEDIO UNITARIO DE R$
+
+POSICAO VENDIDA DE BOVAM122 - 500 OPCOES DE
+CODIGO BOVAM122 DA EMPRESA ISHARES IBOVESPA
+FUNDO DE INDICE (BOVA11 / BOVAM122 /
+10.406.511/0001-61). CUSTO MEDIO UNITARIO DE R$
+
+Página 48 de 52
+
+249,70
+
+0,00
+
+0,00
+
+992,66
+
+0,00
+
+0,00
+
+1.296,26
+
+0,00
+
+0,00
+
+1.213,35
+
+0,00
+
+0,00
+
+CHARLES HAMILTON DOS SANTOS LIMA
+
+NOME:
+CPF:
+DECLARAÇÃO DE AJUSTE ANUAL
+
+562.155.684-49
+
+16
+
+16
+
+16
+
+16
+
+16
+
+16
+
+16
+
+16
+
+16
+
+16
+
+16
+
+16
+
+16
+
+16
+
+POSICAO VENDIDA DE BOVAM123 - 250 OPCOES DE
+CODIGO BOVAM123 DA EMPRESA ISHARES IBOVESPA
+FUNDO DE INDICE (BOVA11 / BOVAM123 /
+10.406.511/0001-61). CUSTO MEDIO UNITARIO DE R$
+
+POSICAO VENDIDA DE BOVAN129 - 200 OPCOES DE
+CODIGO BOVAN129 DA EMPRESA ISHARES IBOVESPA
+FUNDO DE INDICE (BOVA11 / BOVAN129 /
+10.406.511/0001-61). CUSTO MEDIO UNITARIO DE R$
+
+POSICAO VENDIDA DE BRAPA257 - 800 OPCOES DE
+CODIGO BRAPA257 DA EMPRESA BRADESPAR S.A.
+(BRAP4 / BRAPA257 / 03.847.461/0001-92). CUSTO MEDIO
+UNITARIO DE R$ 0,9687
+
+POSICAO VENDIDA DE BRAPB267 - 1100 OPCOES DE
+CODIGO BRAPB267 DA EMPRESA BRADESPAR S.A.
+(BRAP4 / BRAPB267 / 03.847.461/0001-92). CUSTO MEDIO
+UNITARIO DE R$ 1,1984
+
+POSICAO VENDIDA DE BRAPM212 - 1000 OPCOES DE
+CODIGO BRAPM212 DA EMPRESA BRADESPAR S.A.
+(BRAP4 / BRAPM212 / 03.847.461/0001-92). CUSTO
+MEDIO UNITARIO DE R$ 0,2996
+
+POSICAO VENDIDA DE BRAPM257 - 600 OPCOES DE
+CODIGO BRAPM257 DA EMPRESA BRADESPAR S.A.
+(BRAP4 / BRAPM257 / 03.847.461/0001-92). CUSTO
+MEDIO UNITARIO DE R$ 0,3495
+
+POSICAO VENDIDA DE CIELB430 - 2000 OPCOES DE
+CODIGO CIELB430 DA EMPRESA CIELO S.A. -
+INSTITUICAO DE PAGAMENTO (CIEL3 / CIELB430 /
+01.027.058/0001-91). CUSTO MEDIO UNITARIO DE R$
+0,4694
+
+POSICAO VENDIDA DE CIELM403 - 2000 OPCOES DE
+CODIGO CIELM403 DA EMPRESA CIELO S.A. -
+INSTITUICAO DE PAGAMENTO (CIEL3 / CIELM403 /
+01.027.058/0001-91). CUSTO MEDIO UNITARIO DE R$
+0,0799
+
+POSICAO VENDIDA DE CIELM428 - 2500 OPCOES DE
+CODIGO CIELM428 DA EMPRESA CIELO S.A. -
+INSTITUICAO DE PAGAMENTO (CIEL3 / CIELM428 /
+01.027.058/0001-91). CUSTO MEDIO UNITARIO DE R$
+0,0599
+
+POSICAO VENDIDA DE CIELN470 - 2000 OPCOES DE
+CODIGO CIELN470 DA EMPRESA CIELO S.A. -
+INSTITUICAO DE PAGAMENTO (CIEL3 / CIELN470 /
+01.027.058/0001-91). CUSTO MEDIO UNITARIO DE R$
+0,1798
+
+POSICAO VENDIDA DE GGBRB242 - 2000 OPCOES DE
+CODIGO GGBRB242 DA EMPRESA GERDAU S.A. (GGBR4
+/ GGBRB242 / 33.611.500/0001-19). CUSTO MEDIO
+UNITARIO DE R$ 0,9512
+
+POSICAO VENDIDA DE GGBRM228 - 1100 OPCOES DE
+CODIGO GGBRM228 DA EMPRESA GERDAU S.A.
+(GGBR4 / GGBRM228 / 33.611.500/0001-19). CUSTO
+MEDIO UNITARIO DE R$ 0,5393
+
+POSICAO VENDIDA DE GGBRM235 - 1600 OPCOES DE
+CODIGO GGBRM235 DA EMPRESA GERDAU S.A.
+(GGBR4 / GGBRM235 / 33.611.500/0001-19). CUSTO
+MEDIO UNITARIO DE R$ 1,0099
+
+POSICAO VENDIDA DE GOAUM125 - 300 OPCOES DE
+CODIGO GOAUM125 DA EMPRESA METALURGICA
+GERDAU S.A. (GOAU4 / GOAUM125 / 92.690.783/0001-09).
+CUSTO MEDIO UNITARIO DE R$ 0,6591
+
+Página 49 de 52
+
+IMPOSTO SOBRE A RENDA - PESSOA FÍSICA
+EXERCÍCIO 2025
+
+ANO-CALENDÁRIO 2024
+
+194,75
+
+0,00
+
+0,00
+
+573,24
+
+0,00
+
+0,00
+
+774,96
+
+0,00
+
+0,00
+
+1.318,24
+
+0,00
+
+0,00
+
+299,60
+
+0,00
+
+0,00
+
+209,70
+
+0,00
+
+0,00
+
+938,80
+
+0,00
+
+0,00
+
+159,80
+
+0,00
+
+0,00
+
+149,75
+
+0,00
+
+0,00
+
+359,60
+
+0,00
+
+0,00
+
+1.902,40
+
+0,00
+
+0,00
+
+593,23
+
+0,00
+
+0,00
+
+1.615,84
+
+0,00
+
+0,00
+
+197,73
+
+0,00
+
+0,00
+
+CHARLES HAMILTON DOS SANTOS LIMA
+
+NOME:
+CPF:
+DECLARAÇÃO DE AJUSTE ANUAL
+
+562.155.684-49
+
+16
+
+16
+
+16
+
+16
+
+16
+
+16
+
+16
+
+16
+
+16
+
+16
+
+16
+
+16
+
+16
+
+POSICAO VENDIDA DE ITSAB106 - 800 OPCOES DE
+CODIGO ITSAB106 DA EMPRESA ITAUSA S.A. (ITSA4 /
+ITSAB106 / 61.532.644/0001-15). CUSTO MEDIO UNITARIO
+DE R$ 0,3695
+
+POSICAO VENDIDA DE ITSAN106 - 800 OPCOES DE
+CODIGO ITSAN106 DA EMPRESA ITAUSA S.A. (ITSA4 /
+ITSAN106 / 61.532.644/0001-15). CUSTO MEDIO
+UNITARIO DE R$ 0,191
+
+POSICAO VENDIDA DE PETRA373 - 1200 OPCOES DE
+CODIGO PETRA373 DA EMPRESA PETROLEO
+BRASILEIRO S.A. PETROBRAS (PETR4 / PETRA373 /
+33.000.167/0001-01). CUSTO MEDIO UNITARIO DE R$
+1,9274
+
+POSICAO VENDIDA DE PETRB344 - 400 OPCOES DE
+CODIGO PETRB344 DA EMPRESA PETROLEO
+BRASILEIRO S.A. PETROBRAS (PETR4 / PETRB344 /
+33.000.167/0001-01). CUSTO MEDIO UNITARIO DE R$
+2,7363
+
+POSICAO VENDIDA DE PETRB379 - 100 OPCOES DE
+CODIGO PETRB379 DA EMPRESA PETROLEO
+BRASILEIRO S.A. PETROBRAS (PETR4 / PETRB379 /
+33.000.167/0001-01). CUSTO MEDIO UNITARIO DE R$
+1,6378
+
+POSICAO VENDIDA DE PETRM354 - 5000 OPCOES DE
+CODIGO PETRM354 DA EMPRESA PETROLEO
+BRASILEIRO S.A. PETROBRAS (PETR4 / PETRM354 /
+33.000.167/0001-01). CUSTO MEDIO UNITARIO DE R$
+0,2097
+
+POSICAO VENDIDA DE PETRM381 - 400 OPCOES DE
+CODIGO PETRM381 DA EMPRESA PETROLEO
+BRASILEIRO S.A. PETROBRAS (PETR4 / PETRM381 /
+33.000.167/0001-01). CUSTO MEDIO UNITARIO DE R$
+0,719
+
+POSICAO VENDIDA DE PETRM383 - 1200 OPCOES DE
+CODIGO PETRM383 DA EMPRESA PETROLEO
+BRASILEIRO S.A. PETROBRAS (PETR4 / PETRM383 /
+33.000.167/0001-01). CUSTO MEDIO UNITARIO DE R$
+1,9873
+
+POSICAO VENDIDA DE PETRN374 - 400 OPCOES DE
+CODIGO PETRN374 DA EMPRESA PETROLEO
+BRASILEIRO S.A. PETROBRAS (PETR4 / PETRN374 /
+33.000.167/0001-01). CUSTO MEDIO UNITARIO DE R$
+2,1072
+
+POSICAO VENDIDA DE PETRN379 - 100 OPCOES DE
+CODIGO PETRN379 DA EMPRESA PETROLEO
+BRASILEIRO S.A. PETROBRAS (PETR4 / PETRN379 /
+33.000.167/0001-01). CUSTO MEDIO UNITARIO DE R$
+1,2384
+
+POSICAO VENDIDA DE PRIOA470 - 600 OPCOES DE
+CODIGO PRIOA470 DA EMPRESA PETRO RIO S.A.
+(PRIO3 / PRIOA470 / 10.629.105/0001-68). CUSTO MEDIO
+UNITARIO DE R$ 1,8775
+
+POSICAO VENDIDA DE PRIOB450 - 400 OPCOES DE
+CODIGO PRIOB450 DA EMPRESA PETRO RIO S.A.
+(PRIO3 / PRIOB450 / 10.629.105/0001-68). CUSTO MEDIO
+UNITARIO DE R$ 3,5452
+
+POSICAO VENDIDA DE PRIOM430 - 800 OPCOES DE
+CODIGO PRIOM430 DA EMPRESA PETRO RIO S.A.
+(PRIO3 / PRIOM430 / 10.629.105/0001-68). CUSTO MEDIO
+UNITARIO DE R$ 1,6977
+
+Página 50 de 52
+
+IMPOSTO SOBRE A RENDA - PESSOA FÍSICA
+EXERCÍCIO 2025
+
+ANO-CALENDÁRIO 2024
+
+295,60
+
+0,00
+
+0,00
+
+152,80
+
+0,00
+
+0,00
+
+2.312,88
+
+0,00
+
+0,00
+
+1.094,52
+
+0,00
+
+0,00
+
+163,78
+
+0,00
+
+0,00
+
+1.048,50
+
+0,00
+
+0,00
+
+287,60
+
+0,00
+
+0,00
+
+2.384,76
+
+0,00
+
+0,00
+
+842,88
+
+0,00
+
+0,00
+
+123,84
+
+0,00
+
+0,00
+
+1.126,50
+
+0,00
+
+0,00
+
+1.418,08
+
+0,00
+
+0,00
+
+1.358,16
+
+0,00
+
+0,00
+
+CHARLES HAMILTON DOS SANTOS LIMA
+
+NOME:
+CPF:
+DECLARAÇÃO DE AJUSTE ANUAL
+
+562.155.684-49
+
+16
+
+16
+
+16
+
+16
+
+16
+
+16
+
+16
+
+16
+
+16
+
+16
+
+16
+
+16
+
+16
+
+16
+
+16
+
+POSICAO VENDIDA DE PRIOM470 - 400 OPCOES DE
+CODIGO PRIOM470 DA EMPRESA PETRO RIO S.A.
+(PRIO3 / PRIOM470 / 10.629.105/0001-68). CUSTO MEDIO
+UNITARIO DE R$ 1,3482
+
+POSICAO VENDIDA DE PRION480 - 400 OPCOES DE
+CODIGO PRION480 DA EMPRESA PETRO RIO S.A.
+(PRIO3 / PRION480 / 10.629.105/0001-68). CUSTO MEDIO
+UNITARIO DE R$ 2,6514
+
+POSICAO VENDIDA DE VALEA826 - 300 OPCOES DE
+CODIGO VALEA826 DA EMPRESA VALE S.A. (VALE3 /
+VALEA826 / 33.592.510/0001-54). CUSTO MEDIO
+UNITARIO DE R$ 0,5293
+
+POSICAO VENDIDA DE VALEB766 - 300 OPCOES DE
+CODIGO VALEB766 DA EMPRESA VALE S.A. (VALE3 /
+VALEB766 / 33.592.510/0001-54). CUSTO MEDIO
+UNITARIO DE R$ 3,0559
+
+POSICAO VENDIDA DE VALEB790 - 300 OPCOES DE
+CODIGO VALEB790 DA EMPRESA VALE S.A. (VALE3 /
+VALEB790 / 33.592.510/0001-54). CUSTO MEDIO
+UNITARIO DE R$ 2,7763
+
+POSICAO VENDIDA DE VALEB85 - 400 OPCOES DE
+CODIGO VALEB85 DA EMPRESA VALE S.A. (VALE3 /
+VALEB85 / 33.592.510/0001-54). CUSTO MEDIO UNITARIO
+DE R$ 1,0786
+
+POSICAO VENDIDA DE VALEC700 - 100 OPCOES DE
+CODIGO VALEC700 DA EMPRESA VALE S.A. (VALE3 /
+VALEC700 / 33.592.510/0001-54). CUSTO MEDIO
+UNITARIO DE R$ 8,4487
+
+POSICAO VENDIDA DE VALEM791 - 300 OPCOES DE
+CODIGO VALEM791 DA EMPRESA VALE S.A. (VALE3 /
+VALEM791 / 33.592.510/0001-54). CUSTO MEDIO
+UNITARIO DE R$ 1,1718
+
+POSICAO VENDIDA DE VALEN756 - 400 OPCOES DE
+CODIGO VALEN756 DA EMPRESA VALE S.A. (VALE3 /
+VALEN756 / 33.592.510/0001-54). CUSTO MEDIO
+UNITARIO DE R$ 1,3182
+
+POSICAO VENDIDA DE VALEN801 - 300 OPCOES DE
+CODIGO VALEN801 DA EMPRESA VALE S.A. (VALE3 /
+VALEN801 / 33.592.510/0001-54). CUSTO MEDIO
+UNITARIO DE R$ 1,9208
+
+POSICAO VENDIDA DE WEGEA375 - 1000 OPCOES DE
+CODIGO WEGEA375 DA EMPRESA WEG S.A. (WEGE3 /
+WEGEA375 / 84.429.695/0001-11). CUSTO MEDIO
+UNITARIO DE R$ 0,4594
+
+POSICAO VENDIDA DE WEGEM350 - 500 OPCOES DE
+CODIGO WEGEM350 DA EMPRESA WEG S.A. (WEGE3 /
+WEGEM350 / 84.429.695/0001-11). CUSTO MEDIO
+UNITARIO DE R$ 0,6991
+
+POSIÇÃO VENDIDA DE ABEVA137 - 2400 OPCOES DE
+CODIGO ABEVA137 DA EMPRESA AMBEV S.A. (ABEV3 /
+ABEVA137 / 07.526.557/0001-00). CUSTO MEDIO
+UNITARIO DE R$ 0,3495
+
+POSIÇÃO VENDIDA DE ABEVM117 - 1000 OPCOES DE
+CODIGO ABEVM117 DA EMPRESA AMBEV S.A. (ABEV3
+/ABEVM117 / 07.526.557/0001-00). CUSTO MEDIO
+UNITARIO DE R$ 0,03
+
+POSIÇÃO VENDIDA DE ABEVM137 - 1800 OPCOES DE
+CODIGO ABEVM137 DA EMPRESA AMBEV S.A. (ABEV3
+/ABEVM137 / 07.526.557/0001-00). CUSTO MEDIO
+UNITARIO DE R$ 0,3296
+
+Página 51 de 52
+
+IMPOSTO SOBRE A RENDA - PESSOA FÍSICA
+EXERCÍCIO 2025
+
+ANO-CALENDÁRIO 2024
+
+539,28
+
+0,00
+
+0,00
+
+1.060,56
+
+0,00
+
+0,00
+
+158,79
+
+0,00
+
+0,00
+
+916,77
+
+0,00
+
+0,00
+
+832,89
+
+0,00
+
+0,00
+
+431,44
+
+0,00
+
+0,00
+
+844,87
+
+0,00
+
+0,00
+
+351,54
+
+0,00
+
+0,00
+
+527,28
+
+0,00
+
+0,00
+
+576,24
+
+0,00
+
+0,00
+
+459,40
+
+0,00
+
+0,00
+
+349,55
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+838,80
+
+0,00
+
+30,00
+
+0,00
+
+593,28
+
+0,00
+
+CHARLES HAMILTON DOS SANTOS LIMA
+
+NOME:
+CPF:
+DECLARAÇÃO DE AJUSTE ANUAL
+
+562.155.684-49
+
+16
+
+16
+
+16
+
+16
+
+16
+
+16
+
+16
+
+16
+
+16
+
+16
+
+16
+
+16
+
+16
+
+POSIÇÃO VENDIDA DE ABEVN125 - 4000 OPCOES DE
+CODIGO ABEVN125 DA EMPRESA AMBEV S.A. (ABEV3
+/ABEVN125 / 07.526.557/0001-00). CUSTO MEDIO
+UNITARIO DE R$ 0,3296
+
+POSIÇÃO VENDIDA DE ABEVO12 - 2000 OPCOES DE
+CODIGO ABEVO12 DA EMPRESA AMBEV S.A. (ABEV3
+/ABEVO12 / 07.526.557/0001-00). CUSTO MEDIO
+UNITARIO DE R$ 0,3995
+
+POSIÇÃO VENDIDA DE BEEFM520 - 1000 OPCOES DE
+CODIGO BEEFM520 DA EMPRESA MINERVA S.A. (BEEF3
+/BEEFM520 / 67.620.377/0001-14). CUSTO MEDIO
+UNITARIO DE R$ 0,1997
+
+POSIÇÃO VENDIDA DE BOVAA132 - 600 OPCOES DE
+CODIGO BOVAA132 DA EMPRESA ISHARES IBOVESPA
+FUNDO DE ÍNDICE (BOVA11 / BOVAA132 /
+10.406.511/0001-61). CUSTO MEDIO UNITARIO DE R$
+
+POSIÇÃO VENDIDA DE BOVAM132 - 300 OPCOES DE
+CODIGO BOVAM132 DA EMPRESA ISHARES IBOVESPA
+FUNDO DE ÍNDICE (BOVA11 / BOVAM132 /
+10.406.511/0001-61). CUSTO MEDIO UNITARIO DE R$
+
+POSIÇÃO VENDIDA DE ITSAA999 - 1050 OPCOES DE
+CODIGO ITSAA999 DA EMPRESA ITAUSA S.A. (ITSA4 /
+ITSAA999 / 61.532.644/0001-15). CUSTO MEDIO UNITARIO
+DE R$ 0,5707
+
+POSIÇÃO VENDIDA DE ITSAM104 - 1000 OPCOES DE
+CODIGO ITSAM104 DA EMPRESA ITAUSA S.A. (ITSA4
+/ITSAM104 / 61.532.644/0001-15). CUSTO MEDIO
+UNITARIO DE R$ 0,4194
+
+POSIÇÃO VENDIDA DE PRIOM420 - 300 OPCOES DE
+CODIGO PRIOM420 DA EMPRESA PETRO RIO S.A.
+(PRIO3 /PRIOM420 / 10.629.105/0001-68). CUSTO MEDIO
+UNITARIO DE R$ 2,3435
+
+POSIÇÃO VENDIDA DE VALEM595 - 300 OPCOES DE
+CODIGO VALEM595 DA EMPRESA VALE S.A. (VALE3
+/VALEM595 / 33.592.510/0001-54). CUSTO MEDIO
+UNITARIO DE R$ 1,1085
+
+POSIÇÃO VENDIDA DE VALEM625 - 300 OPCOES DE
+CODIGO VALEM625 DA EMPRESA VALE S.A. (VALE3
+/VALEM625 / 33.592.510/0001-54). CUSTO MEDIO
+UNITARIO DE R$ 3,5453
+
+POSIÇÃO VENDIDA DE VULCM167 - 1000 OPCOES DE
+CODIGO VULCM167 DA EMPRESA VULCABRAS S.A.
+(VULC3 /VULCM167 / 50.926.955/0001-42). CUSTO MEDIO
+UNITARIO DE R$ 0,3496
+
+POSIÇÃO VENDIDA DE VULCN157 - 1000 OPCOES DE
+CODIGO VULCN157 DA EMPRESA VULCABRAS S.A.
+(VULC3 /VULCN157 / 50.926.955/0001-42). CUSTO MEDIO
+UNITARIO DE R$ 0,3497
+
+POSIÇÃO VENDIDA DE ABEV3 - 19600 ACOES DA
+EMPRESA AMBEV S.A. (AMBEV S/A), CODIGO DE
+NEGOCIACAO NA B3: ABEV3. CNPJ: 07.526.557/0001-00.
+CUSTO MEDIO UNITARIO DE R$ 12,4365
+
+IMPOSTO SOBRE A RENDA - PESSOA FÍSICA
+EXERCÍCIO 2025
+
+ANO-CALENDÁRIO 2024
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+0,00
+
+1.318,40
+
+0,00
+
+799,00
+
+0,00
+
+199,70
+
+0,00
+
+476,34
+
+0,00
+
+1.749,06
+
+0,00
+
+599,24
+
+0,00
+
+419,40
+
+0,00
+
+703,05
+
+0,00
+
+332,55
+
+0,00
+
+1.063,59
+
+0,00
+
+349,60
+
+0,00
+
+349,70
+
+0,00
+
+0,00
+
+243.755,40
+
+0,00
+
+TOTAL
+
+32.698,12
+
+253.577,11
+
+0,00
+
+Página 52 de 52
+
